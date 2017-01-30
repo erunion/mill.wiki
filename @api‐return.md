@@ -39,6 +39,7 @@ The `{return type}` should be indicative of the HTTP code that will be delivered
 ```php
 /**
  * ...
+ *
  * @api-return:private {accepted} \Some\Representation
  */
 public function PATCH()
