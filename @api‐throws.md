@@ -40,6 +40,7 @@ Usage with a capability and description type:
 ```php
 /**
  * ...
+ *
  * @api-throws:public {404} \ErrorRepresentation +SomeCapability+ {user}
  */
 public function PATCH()
@@ -53,7 +54,9 @@ With an error code:
 ```php
 /**
  * ...
- * @api-throws:public {403} \ErrorRepresentation (\AppException::USER_NOT_ALLOWED) If the user isn't allowed to do something.
+ *
+ * @api-throws:public {403} \ErrorRepresentation (\AppException::USER_NOT_ALLOWED) 
+ *     If the user isn't allowed to do something.
  */
 public function PATCH()
 {
@@ -66,7 +69,9 @@ Standard usage:
 ```php
 /**
  * ...
- * @api-throws:public {404} \ErrorRepresentation If the user isn't allowed to do something.
+ *
+ * @api-throws:public {404} \ErrorRepresentation If the user isn't allowed to do 
+ *     something.
  */
 public function PATCH()
 {
