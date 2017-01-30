@@ -1,0 +1,13 @@
+Mill is a PHP library for documenting a REST API with a small annotation DSL.
+
+It was built for automatically generating the [Vimeo API](https://developer.vimeo.com/api/endpoints) documentation microsite, and can be compiled down into [API Blueprint](https://apiblueprint.org/) files.
+
+## Resources
+* [Getting Started](Getting Started)
+* [Language Syntax](Language Syntax)
+* Usage
+
+## Installation
+```
+composer require vimeo/mill
+```
