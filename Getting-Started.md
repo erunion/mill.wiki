@@ -67,14 +67,14 @@ class UsersController extends \MyApplication\Controller
      * @api-contentType application/json
      *
      * @api-param:public {int} page (optional) The page number to show.
-     * @api-param:public {int} per_page (optional) Number of items to show on each 
-     *     page. Max 100.
+     * @api-param:public {int} per_page (optional) Number of items to show on 
+     *     each page. Max 100.
      * @api-param:public {string} query Search query.
      *
      * @api-return:public {collection} \MyApplication\Representation\User
      *
-     * @api-throws:public {503} \MyApplication\Representation\Error If search is 
-     *     disabled.
+     * @api-throws:public {503} \MyApplication\Representation\Error If search 
+     *     is disabled.
      */
     public function GET()
     {
