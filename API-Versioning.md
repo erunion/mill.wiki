@@ -1,0 +1,52 @@
+As is the case with all API endpoints, there comes a time where you need to version specific endpoints, parameters, responses, exceptions, or representations. You can handle these types of changes in Mill by using the `@api-version` annotation on resource actions or representations.
+
+## Usage
+### Actions
+On resource actions, `@api-version` is a block-level annotation. This means that it allows you to classify any parameter following it as belonging to that defined version. For example:
+
+```php
+@api-param:public {on_all_version requests}
+@api-version >3.2
+// these will only be greater than 3.2
+@api-param:public {filter}
+@api-param:public {page}
+
+@api-version >=3.4
+// this will be greater than 3.4
+@api-param:private {foo}
+```
+
+* Anything below `@api-version >3.2` will be parsed with `version = >3.2` on it. 
+* Anything below `@api-version >=3.4` will have `version = >=3.4`. 
+* And anything that doesn't follow a `@api-version` annotation will be treated as being available across all versions.
+
+Versioning is currently only supported on [`@api-param`](@api‐param), [`@api-return`](@api‐return), and [`@api-throws`](@api‐throws).
+
+### Representations
+In representations, the `@api-version` annotation works as any other annotation.
+
+```php
+/**
+ * The users' pictures
+ *
+ * @api-field pictures
+ * @api-type representation
+ * @api-subtype \MyApplication\Representations\Picture
+ * @api-version >=3.2
+ */
+```
+
+This response field will be then classified as being available on anything above, or equal to, version `3.2`.
+
+## Supported Version Schemas
+
+| Schema | Translates to |
+| :--- | :--- |
+| 3.4 | =3.4 |
+| >3.4 | >3.4 |
+| >=3.4 | >=3.4 |
+| <3.4 | <3.4 |
+| <=3.3 | <=3.3 |
+| 3.0 - 3.3 | >=3.0 <3.3 |
+| ~3.3 | >=3.3 <4.0 |
+| 3.* | >=3.0 <4.0 |
