@@ -1,0 +1,180 @@
+## Documenting your API
+### Resources
+Resources are a collection of actions (endpoints). These can generally be referred to as a "controller" in a standard MVC appliation structure.
+
+Documenting a resource is easy:
+
+```
+<?php
+namespace MyApplication;
+
+/**
+ * @api-label Search
+ */
+class UsersController extends \MyApplication\Controller
+{
+    ...
+}
+
+```
+
+Here, you can see that we're using the [@api-label](@api‐label) annotation to denote that this controller primarily handles "Search" actions.
+
+If you'd also like to include a full Markdown representation (or anything else, really) description along with this resource for your compiled documentation, you can do so by adding that content into the docblock:
+
+```
+<?php
+namespace MyApplication;
+
+/**
+ * Ham tri-tip labore tongue esse pastrami ipsum shank ullamco boudin pig 
+ * sausage. Sunt landjaeger id, venison incididunt ex pork belly ut eu. 
+ * Chuck frankfurter tenderloin sed ipsum turducken. Alcatra esse rump, 
+ * culpa laboris sausage ut dolor filet mignon frankfurter meatloaf strip 
+ * steak excepteur. Lorem tempor kevin eiusmod doner dolore ipsum ribeye 
+ * boudin dolore duis culpa non anim est. Capicola ea velit salami. 
+ * Leberkas capicola beef excepteur, aliquip brisket occaecat drumstick 
+ * elit short loin.
+ *
+ * @api-label Search
+ */
+class UsersController extends \MyApplication\Controller
+{
+    ...
+}
+```
+
+### Resource Actions
+A resource action (endpoint) is something that you can execute from your API.
+
+Mill is currently a bit opiniated in how it expects the names of your action methods to be; it looks for methods in resources that have RESTful names: GET, POST, PUT, PATCH, and DELETE
+
+Documenting a resource action is easy, however:
+
+```
+/**
+ * @api-label Search
+ */
+class UsersController extends \MyApplication\Controller
+{
+    /**
+     * Search for users.
+     *
+     * @api-label Search
+     *
+     * @api-uri:public {Users} /users
+     *
+     * @api-contentType application/json
+     *
+     * @api-param:public {int} page (optional) The page number to show.
+     * @api-param:public {int} per_page (optional) Number of items to show on each 
+     *     page. Max 100.
+     * @api-param:public {string} query Search query.
+     *
+     * @api-return:public {collection} \MyApplication\Representation\User
+     *
+     * @api-throws:public {503} \MyApplication\Representation\Error If search is 
+     *     disabled.
+     */
+    public function GET()
+    {
+        ...
+    }
+}
+```
+
+Here we're denoting that the action:
+
+* Powers "Search for users", by way of the non-annotated description
+* Handles the `GET /users`
+* Returns its content as `application/json`
+* Has five three request parameters
+* Returns a collection of User representations
+* Can throw a `503 Service Unavailable` error if search is disabled.
+
+### Representations
+A representation is an object of data that can be returned in a resource action. Since these cover a lot more data than a standard resource action, documenting them is a bit more work. 
+
+```
+<?php
+namespace \MyApplication\Representation
+
+/**
+ * @api-label User
+ */
+class User extends \MyApplication\Representation
+{
+    public function _json($user)
+    {
+        return [
+            /**
+             * @api-label The canonical relative URI for the user
+             * @api-field uri
+             * @api-type uri
+             */        
+            'uri' => sprintf('/users/%d', $user->id),
+
+            /**
+             * @api-label The user's display name
+             * @api-field name
+             * @api-type string
+             */
+            'name' => $user->getName(),    
+            
+            /**
+             * @api-label The user's metadata
+             * @api-field metadata
+             * @api-type object
+             */
+            'metadata' => [
+                /**
+                 * @api-label A list of resource URIs related to the user
+                 * @api-field metadata.connections
+                 * @api-type object
+                 */
+                'connections' => [
+                    /**
+                     * @api-label Information about the albums created by this user
+                     * @api-field metadata.connections.albums
+                     * @api-type object
+                     */
+                    'albums' => [
+                        /**
+                         * @api-label API URI that resolves to the connection data.
+                         * @api-field uri
+                         * @api-type uri
+                         */
+                        'uri' => sprintf('/users/%s/albums', $user->id),
+
+                        /**
+                         * @api-label An array of HTTP methods allowed on this URI.
+                         * @api-field options
+                         * @api-type array
+                         */
+                        'options' => ['GET'],
+
+                        /**
+                         * @api-label Total number of items on this connection.
+                         * @api-field total
+                         * @api-type number
+                         */
+                        'total' => $user->getAlbums()->total
+                    ]
+                ]           
+            ]
+        ];
+    }
+}
+```
+
+Here you can see that a User representation can contain:
+
+* `uri`
+* `name`
+* `metadata[connections][albums]`
+
+There are all sorts of different ways to document your representations, so see the [representation language syntax](Language Syntax#representations) section for more examples.
+
+## Other resources
+* Usage
+* [Language Syntax](Language Syntax)
