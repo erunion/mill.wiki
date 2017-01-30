@@ -1,0 +1,48 @@
+Like a standard PHPDoc `@return` annotation, this defines the response, and representation that a resource action returns. The difference here, however, is that this is made up of two parts: the `{return type}`, and the `\Representation`. 
+
+The `{return type}` should be indicative of the HTTP code that will be delivered (ex. "collection", "object", "created", etc.), and the `\Representation` should be representative of the type of response and data that this action deals with. Say if this is a user data action, it might return a `\UserRepresentation`, or however that is set up in your application.
+
+## Syntax
+> @api-return:visibility {return type} \Representation description
+
+## Requirements
+| Required? | Needs a visibility | Supports versioning | Supports deprecation |
+| :--- | :--- | :--- | :--- | 
+| 🚫 | ✅ | ✅ | 🚫 |
+
+## Breakdown
+| Tag | Description | Optional |
+| :--- | :--- | :--- |
+| `:visibility` | [Visibility decorator](visibility) | ✅ |
+| `{return type}` | The type of response that will be returned. Example: `{ok}`, `{accepted}`, `{notmodified}`, etc. | 🚫 |
+| `\Representation` | The fully qualified class name for a representation that will be returned. | 🚫 |
+| `description` | A short description describing why, or what, this response is. | ✅ |
+
+## Available return types 
+| HTTP Code | Designator |
+| :--- | :--- |
+| 200 OK | collection |
+| | directory |
+| | object |
+| 201 Created | clip |
+| | created |
+| 202 Accepted | accepted |
+| 204 No Content | added | 
+| | deleted |
+| | exists |
+| | updated |
+| 304 Not Modified | notmodified |
+
+**Note:** `@api-return` does not support returning 400 or 500 error codes. If you need those, use [`@api-throws`](@api‐throws) instead.
+
+## Examples
+```php
+/**
+ * ...
+ * @api-return:private {accepted} \Some\Representation
+ */
+public function PATCH()
+{
+    ...
+}
+```
