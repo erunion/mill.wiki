@@ -29,10 +29,10 @@ In this case, this exception will be thrown when the `{user}` passed into the ro
 There also exist the concept of a subtype, represented as:
 
 ```php
-@api-throws:public {404} \ErrorRepresentation {user,Group}
+@api-throws:public {404} \ErrorRepresentation {user,group}
 ```
 
-This means that if the supplied group could not be found for the supplied user, an exception will be thrown.  The generated error message for this is: "If the user cannot be found in the Group"
+This means that if the supplied group could not be found for the supplied user, an exception will be thrown.  The generated error message for this is: "If the user cannot be found in the group"
 
 ## Examples
 Usage with a capability and description type:
