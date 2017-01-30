@@ -55,7 +55,7 @@ With an error code:
 /**
  * ...
  *
- * @api-throws:public {403} \ErrorRepresentation (\AppException::USER_NOT_ALLOWED) 
+ * @api-throws:public {403} \ErrorRepresentation (\AppError::USER_NOT_ALLOWED) 
  *     If the user isn't allowed to do something.
  */
 public function PATCH()
