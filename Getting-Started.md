@@ -4,7 +4,7 @@ Resources are a collection of actions (endpoints). These can generally be referr
 
 Documenting a resource is easy:
 
-```
+```php
 <?php
 namespace MyApplication;
 
@@ -22,7 +22,7 @@ Here, you can see that we're using the [@api-label](@api‐label) annotation to 
 
 If you'd also like to include a full Markdown representation (or anything else, really) description along with this resource for your compiled documentation, you can do so by adding that content into the docblock:
 
-```
+```php
 <?php
 namespace MyApplication;
 
@@ -47,11 +47,11 @@ class UsersController extends \MyApplication\Controller
 ### Resource Actions
 A resource action (endpoint) is something that you can execute from your API.
 
-Mill is currently a bit opiniated in how it expects the names of your action methods to be; it looks for methods in resources that have RESTful names: GET, POST, PUT, PATCH, and DELETE
+Mill is currently a bit opinionated in how it expects the names of your action methods to be; it looks for methods in resources that have RESTful names: GET, POST, PUT, PATCH, and DELETE
 
 Documenting a resource action is easy, however:
 
-```
+```php
 /**
  * @api-label Search
  */
@@ -95,7 +95,7 @@ Here we're denoting that the action:
 ### Representations
 A representation is an object of data that can be returned in a resource action. Since these cover a lot more data than a standard resource action, documenting them is a bit more work. 
 
-```
+```php
 <?php
 namespace \MyApplication\Representation
 
