@@ -22,7 +22,7 @@ A request parameter that can be supplied to a resource action.
 ## Tokens
 Because writing out the same parameter for a large number of endpoints can get tiring, we have a system in place that allows you to configure tokens, which act as kind of a short-code for a parameter:
 
-In your `mill.xml` file:
+In your [`mill.xml`](Config) file:
 
 ```xml
 <parameterTokens>
