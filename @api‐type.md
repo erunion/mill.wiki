@@ -37,10 +37,10 @@ $representation = [
     ...
 
     /**
-     * @api-label A list of ratings that have been applied to this object
+     * @api-label MPAA rating
      * @api-field content_rating
      * @api-type enum
-     * @api-options [plus|pro|basic]
+     * @api-options [G|PG|PG-13|R|NC-17|X|NR|UR]
      */
     'content_rating' => $content_rating,
 
