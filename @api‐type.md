@@ -1,7 +1,7 @@
 This describes the type of data that a representation data field contains.
 
 ## Syntax
-> @api-type typeName
+> @api-type type
 
 ## Requirements
 | Required? | Needs a visibility | Supports versioning | Supports deprecation |
