@@ -134,20 +134,20 @@ class User extends \MyApplication\Representation
                  */
                 'connections' => [
                     /**
-                     * @api-label Information about the albums created by this user
+                     * @api-label Info about the albums created by this user
                      * @api-field metadata.connections.albums
                      * @api-type object
                      */
                     'albums' => [
                         /**
-                         * @api-label API URI that resolves to the connection data.
+                         * @api-label URI that resolves to the connection data.
                          * @api-field uri
                          * @api-type uri
                          */
                         'uri' => sprintf('/users/%s/albums', $user->id),
 
                         /**
-                         * @api-label An array of HTTP methods allowed on this URI.
+                         * @api-label Array of HTTP methods allowed on this URI.
                          * @api-field options
                          * @api-type array
                          */
