@@ -35,10 +35,6 @@ In order to instruct Mill on where to look for documentation, and any constraint
 </mill>
 ```
 
-### Notes
-* **For all directory paths, they should be relative to the location of your `mill.xml` configuration file.**
-* If you specify a controller, representation, capability, or scope in your documentation that hasn't been configured here, API documentation generation will fail with errors.
-
 ### Options
 | Option | Optional |Description |
 | --- | --- | --- |
@@ -89,6 +85,10 @@ Here, `\ErrorRepresentation` would have `needsErrorCode="true"`.
 #### `<scopes>`
 #### `<parameterTokens>`
 #### `<uriSegments>`
+
+### Notes
+* **For all directory paths, they should be relative to the location of your `mill.xml` configuration file.**
+* If you specify a controller, representation, capability, or scope in your documentation that hasn't been configured here, API documentation generation will fail with errors.
 
 ### XSD
 If you wish to use it for a reference, Mill has an included [XML schema definition](https://github.com/vimeo/mill/blob/master/config.xsd)
