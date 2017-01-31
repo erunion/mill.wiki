@@ -1,3 +1,5 @@
+* [Documenting your API](#documenting-your-api)
+
 ## Documenting your API
 ### Resources
 Resources are a collection of actions (endpoints). These can generally be referred to as a "controller" in a standard MVC appliation structure.
@@ -174,7 +176,3 @@ Here you can see that a User representation can contain:
 * `metadata[connections][albums]`
 
 There are all sorts of different ways to document your representations, so see the [representation language syntax](Language Syntax#representations) section for more examples.
-
-## Other resources
-* Usage
-* [Language Syntax](Language Syntax)
