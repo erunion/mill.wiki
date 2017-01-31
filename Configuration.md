@@ -35,6 +35,8 @@ In order to instruct Mill on where to look for documentation, and any constraint
 </mill>
 ```
 
+**For all directory paths, they should be relative to the location of your `mill.xml` configuration file.**
+
 *Mill has an included [XML schema definition](https://github.com/vimeo/mill/blob/master/config.xsd) which you can use and reference if you'd like.*
 
 ### Options
@@ -47,7 +49,42 @@ In order to instruct Mill on where to look for documentation, and any constraint
 
 ### Parameters
 #### `<controllers>`
+The `<controllers>` parameter lets you inform Mill on where your API controllers live. You can:
+
+* Use `<directory>` elements to specify a directory name (and `suffix`).
+* Specify a `<class>` element for a specific, fully-qualified class name.
+* Add in an `<excludes>` block, with `<class>` elements for excluding specific controllers from being parsed.
+
 #### `<representations>`
+The `<representations`> parameter lets you inform Mill on where your API data representations (the content that your controllers` return, live. You can:
+
+* Use `<directory>` elements to specify a directory name (and `suffix`).
+  * Add in a `method` attribute so Mill knows the method to pull representation documentation from.
+* Specify a `<class>` element for a specific, fully-qualified class name.
+  * Add in a `method` attribute.
+    * If the representation doesn't have a method, or documentation, you can specify `noMethod="true"`.
+* Add in an `<excludes>` block, with `<class>` elements for excluding specific controllers from being parsed.
+
+##### `<errors>`
+The representation `<errors>` parameter lets you tell Mill where your error representations are (the content that is returned from `@api-throws` annotations. Here you can specify a `<class>` with a a fully-qualified class name. 
+
+A required attribute for the `<class>` element here, is `needsErrorCode`, which tells Mill if your error representation handles, and returns, a unique error code. The way that looks in your documentation is:
+
+```
+/**
+ * ...
+ *
+ * @api-throws:public {403} \ErrorRepresentation (\AppError::USER_NOT_ALLOWED) 
+ *     If the user isn't allowed to do something.
+ */
+public function PATCH()
+{
+    ...
+}
+```
+
+Here, `\ErrorRepresentation` would have `needsErrorCode="true"`.
+
 #### `<capabilities>`
 #### `<scopes>`
 #### `<parameterTokens>`
