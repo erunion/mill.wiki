@@ -116,6 +116,20 @@ Example:
 You can find usage details for scopes in the [`@api-scope`](@api‐scope) documentation.
 
 #### `<parameterTokens>`
+Parameter tokens allow you to create a [`@api-param`](@api‐param) shortcode to save time for common elements in your API (like paging or sorting).
+
+Example:
+
+```xml
+<parameterTokens>
+    <token name="page">{int} page (optional) The page number to show.</token>
+    <token name="per_page">{int} per_page (optional) Number of items to show on each page. Max 100.</token>
+    <token name="filter">{string} filter (optional) Filter to apply to the results.</token>
+</parameterTokens>
+```
+
+You can find usage details for parameter tokens in the [`@api-param`](@api‐param#tokens) documentation.
+
 #### `<uriSegments>`
 
 ### Notes
