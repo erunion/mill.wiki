@@ -37,7 +37,7 @@ In order to instruct Mill on where to look for documentation, and any constraint
 
 *Mill has an included [XML schema definition](https://github.com/vimeo/mill/blob/master/config.xsd) which you can use and reference if you'd like.*
 
-## Options
+### Options
 | Option | Optional |Description |
 | --- | --- | --- |
 | `sinceApiVersion` | 🚫 | This is the first version of your API. eg: "1.0" |
@@ -45,4 +45,10 @@ In order to instruct Mill on where to look for documentation, and any constraint
 | `latestApiVersion` | ✅ | The absolute latest version of your API. |
 | `bootstrap` | 🚫 | Relative path to a PHP bootstrap file that will get loaded before Mill does any work. This is usually a Composer `vendor/autoload.php` file. This is necessary so Mill can access, and parse your API classes for documentation. |
 
-
+### Parameters
+#### `<controllers>`
+#### `<representations>`
+#### `<capabilities>`
+#### `<scopes>`
+#### `<parameterTokens>`
+#### `<uriSegments>`
