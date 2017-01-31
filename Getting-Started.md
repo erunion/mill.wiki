@@ -1,3 +1,4 @@
+* [Configuration](Configuration)
 * [Documenting your API](#documenting-your-api)
 
 ## Documenting your API
