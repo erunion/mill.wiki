@@ -1,5 +1,6 @@
 * [Configuration](Configuration)
 * [Documenting your API](#documenting-your-api)
+* [Generating Documentation](Generating Documentation)
 
 ## Documenting your API
 ### Resources
