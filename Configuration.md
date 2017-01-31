@@ -131,6 +131,18 @@ Example:
 You can find usage details for parameter tokens in the [`@api-param`](@api‐param#tokens) documentation.
 
 #### `<uriSegments>`
+#### `<translations>`
+The uriSegment translations section allows you to set up translation elements for [`@api-uriSegment`](@api‐uriSegment) annotations. Say, in your code, the route for a video is at `/videos/+video_id`, but in your documentation, you want it to just say `/videos/+id`, this is the place todo that.
+
+Example:
+
+```xml
+<uriSegments>
+    <translations>
+        <translation from="id" to="video_id" />
+    </translations>
+</uriSegments>
+```
 
 ### Notes
 * **For all directory paths, they should be relative to the location of your `mill.xml` configuration file.**
