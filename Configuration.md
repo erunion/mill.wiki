@@ -62,7 +62,7 @@ The `<representations`> parameter lets you inform Mill on where your API data re
 * Add in an `<excludes>` block, with `<class>` elements for excluding specific controllers from being parsed.
 
 ##### `<errors>`
-The representation `<errors>` parameter lets you tell Mill where your error representations are (the content that is returned from `@api-throws` annotations. Here you can specify a `<class>` with a a fully-qualified class name. 
+The representation `<errors>` parameter lets you tell Mill where your error representations are (the content that is returned from [`@api-throws`](@api‐throws) annotations. Here you can specify a `<class>` with a a fully-qualified class name. 
 
 A required attribute for the `<class>` element here, is `needsErrorCode`, which tells Mill if your error representation handles, and returns, a unique error code. The way that looks in your documentation is:
 
