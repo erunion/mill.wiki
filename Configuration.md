@@ -82,7 +82,34 @@ public function PATCH()
 Here, `\ErrorRepresentation` would have `needsErrorCode="true"`.
 
 #### `<capabilities>`
+If your API has a capability-backed permission system for granting certain endpoints, or data in representations, to specific users, you should use this to document that.
+
+```xml
+<capabilities>
+    <capability name="BUY_TICKETS" />
+    <capability name="MOVIE_RATINGS" />
+    <capability name="NONE" />
+</capabilities>
+```
+
+You can find usage details for capabilities in the [`@api-capability`](@api‐capability), [`@api-param`](@api‐param), [`@api-return`](@api‐return), and [`@api-throws`](@api‐throws) documentation.
+
 #### `<scopes>`
+If your API has an authentication system that requires a specific scope(s) for using an API endpoint, use this to document those.
+
+Example:
+
+```xml
+<scopes>
+    <scope name="create" />
+    <scope name="delete" />
+    <scope name="edit" />
+    <scope name="public" />
+</scopes>
+```
+
+You can find usage details for scopes in the [`@api-scope`](@api‐scope) documentation.
+
 #### `<parameterTokens>`
 #### `<uriSegments>`
 
