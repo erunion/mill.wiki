@@ -70,7 +70,7 @@ The representation `<errors>` parameter lets you tell Mill where your error repr
 
 A required attribute for the `<class>` element here, is `needsErrorCode`, which tells Mill if your error representation handles, and returns, a unique error code. The way that looks in your documentation is:
 
-```
+```php
 /**
  * ...
  *
