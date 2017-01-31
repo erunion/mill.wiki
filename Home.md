@@ -6,7 +6,7 @@ It was built for automatically generating the [Vimeo API](https://developer.vime
 * [Getting Started](Getting Started)
 * [Configuration](Configuration)
 * [Language Syntax](Language Syntax)
-* Generating Documentation
+* [Generating Documentation](Generating Documentation)
 * Library Usage
 
 ## Installation
