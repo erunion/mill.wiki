@@ -1,3 +1,8 @@
+* [Options](#options)
+* [Parameters](#parameters)
+* [Notes](#notes)
+* [XSD](#xsd)
+
 In order to instruct Mill on where to look for documentation, and any constraints you may have, Mill requires the use of an XML configuration file (`mill.xml`).
 
 ```xml
