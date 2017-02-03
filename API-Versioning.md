@@ -47,6 +47,6 @@ This response field will be then classified as being available on anything above
 | >=3.4 | >=3.4 |
 | <3.4 | <3.4 |
 | <=3.3 | <=3.3 |
-| 3.0 - 3.3 | >=3.0 <3.3 |
+| 3.0 - 3.3 | >=3.0 <=3.3 |
 | ~3.3 | >=3.3 <4.0 |
 | 3.* | >=3.0 <4.0 |
