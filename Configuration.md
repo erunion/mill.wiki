@@ -21,10 +21,10 @@ In order to instruct Mill on where to look for documentation, and any constraint
 
             <class name="\My\Application\Representations\Representation" noMethod="true" />
 
-            <exclude>
-                <class name="\My\Application\Representations\Error" />
-                <class name="\My\Application\Representations\CodedError" />
-            </exclude>
+            <excludes>
+                <exclude name="\My\Application\Representations\Error" />
+                <exclude name="\My\Application\Representations\CodedError" />
+            </excludes>
         </filter>
 
         <errors>
@@ -59,7 +59,7 @@ The `<representations`> parameter lets you inform Mill on where your API data re
 * Specify a `<class>` element for a specific, fully-qualified class name.
   * Add in a `method` attribute.
     * If the representation doesn't have a method, or documentation, you can specify `noMethod="true"`.
-* Add in an `<excludes>` block, with `<class>` elements for excluding specific controllers from being parsed.
+* Add in an `<excludes>` block, with `<name>` elements for excluding specific controllers from being parsed.
 
 ##### `<errors>`
 The representation `<errors>` parameter lets you tell Mill where your error representations are (the content that is returned from [`@api-throws`](@api‐throws) annotations. Here you can specify a `<class>` with a a fully-qualified class name. 
