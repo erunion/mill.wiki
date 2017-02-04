@@ -19,11 +19,10 @@ In order to instruct Mill on where to look for documentation, and any constraint
         <filter>
             <directory name="src/Representations/" method="create" suffix=".php"  />
 
-            <class name="\My\Application\Representations\Representation" noMethod="true" />
-
             <excludes>
                 <exclude name="\My\Application\Representations\Error" />
                 <exclude name="\My\Application\Representations\CodedError" />
+                <exclude name="\My\Application\Representations\Representation" />
             </excludes>
         </filter>
 
