@@ -55,9 +55,8 @@ The `<representations`> parameter lets you inform Mill on where your API data re
 
 * Use `<directory>` elements to specify a directory name (and `suffix`).
   * Add in a `method` attribute so Mill knows the method to pull representation documentation from.
-* Specify a `<class>` element for a specific, fully-qualified class name.
-  * Add in a `method` attribute.
-    * If the representation doesn't have a method, or documentation, you can specify `noMethod="true"`.
+* Specify a `<class>` element for a specific, fully-qualified class name, and add a `method attribute`.
+   * If the representation doesn't have a method, or documentation, you should add it to the `excludes` block.
 * Add in an `<excludes>` block, with `<name>` elements for excluding specific controllers from being parsed.
 
 ##### `<errors>`
