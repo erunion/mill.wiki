@@ -47,3 +47,15 @@ public function PATCH()
     ...
 }
 ```
+
+```php
+/**
+ * ...
+ *
+ * @api-public {notmodified} If no content has changed since the last modified date. 
+ */
+public function GET()
+{
+    ...
+}
+```
