@@ -2,7 +2,7 @@
 * [[Configuration]]
 * [[Generating Documentation]]
 
-**Language Syntax**
+### Language Syntax
 * Resources
  * [[@api‐label]]
 * Actions
