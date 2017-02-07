@@ -1,4 +1,4 @@
-Like a standard PHPDoc `@return` annotation, this defines the response, and representation that a resource action returns. The difference here, however, is that this is made up of two parts: the `{return type}`, and the `\Representation`. 
+Like a standard [PHPDoc](https://phpdoc.org/) [`@return`](https://phpdoc.org/docs/latest/references/phpdoc/tags/return.html) annotation, this defines the response, and representation that a resource action returns. The difference here, however, is that this is made up of two parts: the `{return type}`, and the `\Representation`. 
 
 The `{return type}` should be indicative of the HTTP code that will be delivered (ex. "collection", "object", "created", etc.), and the `\Representation` should be representative of the type of response and data that this action deals with. Say if this is a user data action, it might return a `\UserRepresentation`, or however that is set up in your application.
 
