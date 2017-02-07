@@ -1,6 +1,6 @@
 This describes the content that exists inside of the supported parent [`@api-type`](@api‐type). 
 
-This is only allowed on representation fields who's `@api-type` is either `array` or `representation`.
+This is only allowed on representation fields who's [`@api-type`](@api‐type) is either `array` or `representation`.
 
 ## Syntax
 > @api-subtype identifier
