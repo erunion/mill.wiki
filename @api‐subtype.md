@@ -21,7 +21,7 @@ When `array`:
 ## Breakdown
 | Tag | Description | Optional |
 | :--- | :--- | :--- |
-| `identifier` | This is an identifier for what is contained within the parent `@api-type` data. Say if `@api-type` is `array`, this might be `object`, or if `@api-type` is `representation`, this might be `\SomeFullyQualifiedClass`. Note that if `@api-type` is `representation`, then the subtype identifier **must** be a fully qualified class name. |
+| `identifier` | This is an identifier for what is contained within the parent [`@api-type`](@api‐type) data. Say if [`@api-type`](@api‐type) is `array`, this might be `object`, or if [`@api-type`](@api‐type) is `representation`, this might be `\SomeFullyQualifiedClass`. Note that if [`@api-type`](@api‐type) is `representation`, then the subtype identifier **must** be a fully qualified class name. |
 
 ## Examples
 On an array:
