@@ -32,7 +32,7 @@ In your [`mill.xml`](Configuration) file:
 </parameterTokens>
 ```
 
-And then you can just reference the token as part of `@api-param`:
+And then you can just reference the token as part of [`@api-param`](@api-param):
 
 ```php
 @api-param:public {page}
