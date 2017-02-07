@@ -4,7 +4,10 @@
 * [[Generating Documentation]]
 
 #### Language Syntax
-* Resources
+* [[API Versioning]]
+* [[Deprecation]]
+* [[Visibility]]
+* [Resources](Getting Started#resources)
  * [[@api‐label]]
 * Actions
  * [[@api‐capability]]
