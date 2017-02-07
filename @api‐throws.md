@@ -18,7 +18,7 @@ This represents an exception that may be thrown inside of a resource action.
 | `description` | A short description describing why, or what, this error is. | ✅ |
 
 ## Types and subtypes
-In addition to supporting straight descriptions, the `@api-throws` annotation also supports the concept of "types" and "subtypes". For example:
+In addition to supporting straight descriptions, the [`@api-throws`](@api-throws) annotation also supports the concept of "types" and "subtypes". For example:
 
 ```php
 @api-throws:public {404} \ErrorRepresentation {user}
