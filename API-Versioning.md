@@ -39,6 +39,6 @@ In representations, the [`@api-version`](@api-version) annotation works as any o
 This response field will be then constrained to being available on anything above, or equal to, version `3.2`.
 
 ## Supported constraint schemas
-The backend for the Mill versioning system uses the core [composer/semver](https://github.com/composer/semver) package from Composer, so standard semver constraints will work, but you can see their versions documentation for more proper information:
+The backend for the Mill versioning system uses the core [composer/semver](https://github.com/composer/semver) package from Composer, so standard [Semver](http://semver.org/) constraints will work, but you can see their versions documentation for more proper information:
 
 https://getcomposer.org/doc/articles/versions.md
