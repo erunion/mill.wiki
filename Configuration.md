@@ -4,11 +4,14 @@ In order to instruct Mill on where to look for documentation, and any constraint
 <?xml version="1.0" encoding="UTF-8"?>
 <mill
     name="Movie showtimes API"
-    sinceApiVersion="1.0"
-    defaultApiVersion="1.1"
-    latestApiVersion="1.2"
     bootstrap="vendor/autoload.php"
 >
+    <versions>
+        <version name="1.0" />
+        <version name="1.1" default="true" />
+        <version name="1.2" />
+    </versions>
+
     <controllers>
         <filter>
             <directory name="src/Controllers/" suffix=".php" />
@@ -37,12 +40,14 @@ In order to instruct Mill on where to look for documentation, and any constraint
 ### Options
 | Option | Optional |Description |
 | --- | --- | --- |
-| `sinceApiVersion` | 🚫 | This is the first version of your API. eg: "1.0" |
-| `defaultApiVersion` | ✅ | If you happen to have a latest API version that's different than that normal developers of your API get, this is your "default" API version. So if your latest is "1.2", but normal users are on "1.1", this would be "1.1". |
-| `latestApiVersion` | ✅ | The absolute latest version of your API. |
 | `bootstrap` | 🚫 | Relative path to a PHP bootstrap file that will get loaded before Mill does any work. This is usually a Composer `vendor/autoload.php` file. This is necessary so Mill can access, and parse your API classes for documentation. |
 
 ### Parameters
+#### `<versions>`
+The `<versions>` param lets you inform Mill on the various version of your API that exist. From here, Mill will then know what versions to compile documentation for.
+
+To set a "default" API version, use the `default="true"` attribute. You must have a default version set, and there can only be one.
+
 #### `<controllers>`
 The `<controllers>` parameter lets you inform Mill on where your API controllers live. You can:
 
