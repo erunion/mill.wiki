@@ -2,7 +2,7 @@ As is the case with all API endpoints, there comes a time where you need to vers
 
 ## Usage
 ### Actions
-On resource actions, [`@api-version`](@api-version) is a block-level annotation. This means that it allows you to classify any parameter following it as belonging to that defined version. For example:
+On resource actions, [`@api-version`](@api-version) is a block-level annotation. This means that it allows you to classify any parameter following it as belonging to that defined version constraint. For example:
 
 ```php
 @api-param:public {on_all_version requests}
@@ -18,7 +18,7 @@ On resource actions, [`@api-version`](@api-version) is a block-level annotation.
 
 * Anything below `@api-version >3.2` will be parsed with `version = >3.2` on it. 
 * Anything below `@api-version >=3.4` will have `version = >=3.4`. 
-* And anything that doesn't follow a `@api-version` annotation will be treated as being available across all versions.
+* And anything that doesn't follow a [`@api-version`](@api-version) annotation will be treated as being available across all versions.
 
 Versioning is currently only supported on [`@api-param`](@api‐param), [`@api-return`](@api‐return), and [`@api-throws`](@api‐throws).
 
@@ -36,17 +36,9 @@ In representations, the [`@api-version`](@api-version) annotation works as any o
  */
 ```
 
-This response field will be then classified as being available on anything above, or equal to, version `3.2`.
+This response field will be then constrained to being available on anything above, or equal to, version `3.2`.
 
-## Supported Version Schemas
+## Supported constraint schemas
+The backend for the Mill versioning system uses the core [composer/semver](https://github.com/composer/semver) package from Composer, so standard semver constraints will work, but you can see their versions documentation for more proper information:
 
-| Schema | Translates to |
-| :--- | :--- |
-| 3.4 | =3.4 |
-| >3.4 | >3.4 |
-| >=3.4 | >=3.4 |
-| <3.4 | <3.4 |
-| <=3.3 | <=3.3 |
-| 3.0 - 3.3 | >=3.0 <=3.3 |
-| ~3.3 | >=3.3 <4.0 |
-| 3.* | >=3.0 <4.0 |
+https://getcomposer.org/doc/articles/versions.md
