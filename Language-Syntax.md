@@ -1,6 +1,6 @@
-* [API Versioning](API-Versioning)
-* [Deprecation](Deprecation)
-* [Visibility](Visibility)
+* [[API-Versioning]]
+* [[Deprecation]]
+* [[Visibility]]
 
 ## Resources
 | @annotation | Description |
