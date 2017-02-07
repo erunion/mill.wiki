@@ -22,7 +22,7 @@ class UsersController extends \MyApplication\Controller
 
 ```
 
-Here, you can see that we're using the [[@api‐label]] annotation to denote that this controller primarily handles "Search" actions.
+Here, you can see that we're using the [`@api‐label`](@api-label) annotation to denote that this controller primarily handles "Search" actions.
 
 If you'd also like to include a full Markdown representation (or anything else, really) description along with this resource for your compiled documentation, you can do so by adding that content into the docblock:
 
