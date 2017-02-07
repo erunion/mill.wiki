@@ -33,7 +33,7 @@ The `{return type}` should be indicative of the HTTP code that will be delivered
 | | updated |
 | 304 Not Modified | notmodified |
 
-**Note:** `@api-return` does not support returning 400 or 500 error codes. If you need those, use [`@api-throws`](@api‐throws) instead.
+**Note:** [`@api-return`](@api-return) does not support returning 400 or 500 error codes. If you need those, use [`@api-throws`](@api‐throws) instead.
 
 ## Examples
 ```php
