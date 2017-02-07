@@ -2,10 +2,11 @@
 * [[Configuration]]
 * [[Generating Documentation]]
 
-### Language Syntax
-* Resources
- * [[@api‐label]]
-* Actions
+#### Language Syntax
+##### Resources
+* [[@api‐label]]
+
+##### Actions
  * [[@api‐capability]]
  * [[@api‐contentType]]
  * [[@api‐label]]
