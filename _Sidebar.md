@@ -7,7 +7,7 @@
 * [[API Versioning]]
 * [[Deprecation]]
 * [[Visibility]]
-* [Resources](Getting Started#resources)
+* Resources
  * [[@api‐label]]
 * Actions
  * [[@api‐capability]]
