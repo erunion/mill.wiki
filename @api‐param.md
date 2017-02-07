@@ -11,7 +11,7 @@ A request parameter that can be supplied to a resource action.
 ## Breakdown
 | Tag | Description | Optional |
 | :--- | :--- | :--- |
-| `:visibility` | [Visibility decorator](visibility) | ✅ |
+| `:visibility` | [Visibility decorator](Visibility) | ✅ |
 | `{type}` | This can be a reference to the type of variable that is being passed in (string, boolean, array, etc.), or can be one of the [tokens](#tokens) that are configured for your API. | 🚫 |
 | `variable` | This is the name of the variable that the developer should pass in the request. | 🚫 |
 | `[value1|value2]` | This is a list of available values that the developer can use with this parameter. | ✅ |
