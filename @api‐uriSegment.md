@@ -11,7 +11,7 @@ This allows you to describe the segments, or parameters, of a particular resourc
 ## Breakdown
 | Tag | Description | Optional |
 | :--- | :--- | :--- |
-| `uri` | This is the corresponding `@api-uri` URI that this segment/parameter exists on. As with , it's recommended that these conform to [RFC 3986](https://tools.ietf.org/html/rfc3986) and [RFC 6570](https://tools.ietf.org/html/rfc6570). | 🚫 |
+| `uri` | This is the corresponding [`@api-uri`](@api-uri) URI that this segment/parameter exists on. As with , it's recommended that these conform to [RFC 3986](https://tools.ietf.org/html/rfc3986) and [RFC 6570](https://tools.ietf.org/html/rfc6570). | 🚫 |
 | `{type}` | This can be a reference to the type of variable that is being passed in (string, boolean, array, etc.), into the accompanying URI. | 🚫 |
 | `variable` | This is the name of the parameter that is used in the URI. | 🚫 |
 | `[value1|value2]` | This is a list of available values that the developer can use with this URI parameter. | ✅ |
