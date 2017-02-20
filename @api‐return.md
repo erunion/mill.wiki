@@ -16,7 +16,7 @@ The `{return type}` should be indicative of the HTTP code that will be delivered
 | `:visibility` | [Visibility decorator](Visibility) | ✅ |
 | `{return type}` | The type of response that will be returned. Example: `{ok}`, `{accepted}`, `{notmodified}`, etc. | 🚫 |
 | `\Representation` | The fully qualified class name for a representation that will be returned. If your action is handling things like a `{delete}` or `{notmodified}` call, that normally don't return any data, you can exclude this. | ✅  |
-| `description` | A short description describing why, or what, this response is. A description is only required when the returning HTTP code for this return is non-200. | 🚫 |
+| `description` | A short description describing why, or what, this response is. A description is only required when the returning HTTP code for this return is non-200. | :asterisk: |
 
 ## Available return types 
 | HTTP Code | Designator |
