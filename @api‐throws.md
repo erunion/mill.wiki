@@ -15,7 +15,7 @@ This represents an exception that may be thrown inside of a resource action.
 | `{http code}` | The HTTP code that will be returned. Example: `{404}`, `{403}`, etc. | 🚫 |
 | `\Representation` | The fully qualified class name for a representation that will be returned. | 🚫 |
 | `(error code)` | An optional error code, if your application supports unique error codes, that this error returns. This can either be a numerical code (ex. `(1234)`), or a fully qualified static accessor (ex. (`\Some\Exception::NOT_ALLOWED`). | ✅ |
-| `description` | A short description describing why, or what, this error is. | ✅ |
+| `description` | A short description describing why, or what, this error is. A description is only required when the returning HTTP code for this return is non-200. | ⭐️ |
 
 ## Types and subtypes
 In addition to supporting straight descriptions, the [`@api-throws`](@api-throws) annotation also supports the concept of "types" and "subtypes". For example:
