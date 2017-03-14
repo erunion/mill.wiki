@@ -9,7 +9,7 @@ This describes the type of data that a representation data field contains.
 | ✅  | 🚫 | ✅  | 🚫 |
 
 ## Available Types
-| Type | Allows subtype | Requires [`@api-subtype`](@api-subtype) | Requires options
+| Type | Allows subtype | Requires [`@api-subtype`](@api-subtype) | Requires options |
 | :--- | :--- | :--- | :--- |
 | array | ✅ | 🚫 | 🚫 |
 | boolean | 🚫 | 🚫 | 🚫 |
