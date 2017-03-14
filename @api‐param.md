@@ -19,6 +19,20 @@ A request parameter that can be supplied to a resource action.
 | `+capability+` | Defined capability that the instance developer's application should possess. | ✅ |
 | `description` | Description of what the parameter is for. | 🚫 |
 
+### Supported Types
+| Type |
+| :--- | 
+| array |
+| boolean |
+| datetime |
+| float |
+| enum |
+| integer |
+| number |
+| object |
+| string |
+| timestamp |
+
 ## Tokens
 Because writing out the same parameter for a large number of endpoints can get tiring, we have a system in place that allows you to configure tokens, which act as kind of a short-code for a parameter:
 
