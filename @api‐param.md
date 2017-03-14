@@ -20,18 +20,18 @@ A request parameter that can be supplied to a resource action.
 | `description` | Description of what the parameter is for. | 🚫 |
 
 ### Supported Types
-| Type |
-| :--- | 
-| array |
-| boolean |
-| datetime |
-| float |
-| enum |
-| integer |
-| number |
-| object |
-| string |
-| timestamp |
+| Type | Blueprint conversion |
+| :--- | :--- |
+| array | array |
+| boolean | boolean |
+| datetime | string |
+| float | number |
+| enum | enum |
+| integer | number |
+| number | number |
+| object | object |
+| string | string |
+| timestamp | string |
 
 ## Tokens
 Because writing out the same parameter for a large number of endpoints can get tiring, we have a system in place that allows you to configure tokens, which act as kind of a short-code for a parameter:
@@ -40,8 +40,8 @@ In your [`mill.xml`](Configuration) file:
 
 ```xml
 <parameterTokens>
-    <token name="page">{int} page (optional) The page number to show.</token>
-    <token name="per_page">{int} per_page (optional) Number of items to show on each page. Max 100.</token>
+    <token name="page">{integer} page (optional) The page number to show.</token>
+    <token name="per_page">{integer} per_page (optional) Number of items to show on each page. Max 100.</token>
     <token name="filter">{string} filter (optional) Filter to apply to the results.</token>
 </parameterTokens>
 ```
