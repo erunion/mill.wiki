@@ -40,6 +40,7 @@ In order to instruct Mill on where to look for documentation, and any constraint
 ### Options
 | Option | Optional |Description |
 | --- | --- | --- |
+| `name` | ✅ | This is the canonical name of your API. When you generate API Blueprint files, this will be the header declaration. |
 | `bootstrap` | 🚫 | Relative path to a PHP bootstrap file that will get loaded before Mill does any work. This is usually a Composer `vendor/autoload.php` file. This is necessary so Mill can access, and parse your API classes for documentation. |
 
 ### Parameters
