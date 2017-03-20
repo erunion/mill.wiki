@@ -5,7 +5,7 @@ This allows you to describe the segments, or parameters, of a particular resourc
 
 ## Requirements
 | Required? | Needs a visibility | Supports versioning | Supports deprecation |
-| :--- | :--- | :--- | :--- | 
+| :--- | :--- | :--- | :--- |
 | 🚫 | 🚫 | 🚫 | 🚫 |
 
 ## Breakdown
@@ -20,15 +20,15 @@ This allows you to describe the segments, or parameters, of a particular resourc
 ## Examples
 ```php
 /**
- * ...
+ * …
  *
  * @api-uri:private:deprecated {Movies} /movies/+id
  * @api-uriSegment {/movies/+id} {integer} id Movie ID
  *
- * ...
+ * …
  */
 public function PATCH()
 {
-    ...
+    …
 }
 ```

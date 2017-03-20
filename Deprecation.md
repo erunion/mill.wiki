@@ -1,4 +1,4 @@
-You might have instances where you need to deprecate a resource action request parameter or URI, you can use the `:deprecated` "decorator". 
+You might have instances where you need to deprecate a resource action request parameter or URI, you can use the `:deprecated` "decorator".
 
 ```php
 /**
@@ -16,12 +16,12 @@ You might have instances where you need to deprecate a resource action request p
  *
  * @api-return:public {object} \MyApplication\Representations\Movie
  *
- * @api-throws:public {404} \MyApplicationRepresentations\Error If the movie 
+ * @api-throws:public {404} \MyApplicationRepresentations\Error If the movie
  *     could not be found.
  */
 public function GET()
 {
-    ...
+    …
 }
 ```
 

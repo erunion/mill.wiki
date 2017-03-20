@@ -1,4 +1,4 @@
-This describes a representation data that returns an enumerated list of expected items. 
+This describes a representation data that returns an enumerated list of expected items.
 
 This is only available on the `enum` [`@api‐type`](@api‐type).
 
@@ -7,7 +7,7 @@ This is only available on the `enum` [`@api‐type`](@api‐type).
 
 ## Requirements
 | Required? | Needs a visibility | Supports versioning | Supports deprecation |
-| :--- | :--- | :--- | :--- | 
+| :--- | :--- | :--- | :--- |
 | ✅ * | 🚫 | ✅ | 🚫 |
 
 ## Breakdown
@@ -18,7 +18,7 @@ This is only available on the `enum` [`@api‐type`](@api‐type).
 ## Examples
 ```php
 $representation = [
-    ...
+    …
 
     /**
      * @api-label MPAA rating
@@ -28,6 +28,6 @@ $representation = [
      */
     'content_rating' => $content_rating,
 
-    ...
+    …
 ];
 ```

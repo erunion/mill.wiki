@@ -5,7 +5,7 @@ This represents an exception that may be thrown inside of a resource action.
 
 ## Requirements
 | Required? | Needs a visibility | Supports versioning | Supports deprecation |
-| :--- | :--- | :--- | :--- | 
+| :--- | :--- | :--- | :--- |
 | 🚫 | ✅ | ✅ | 🚫 |
 
 ## Breakdown
@@ -39,13 +39,13 @@ Usage with a capability and description type:
 
 ```php
 /**
- * ...
+ * …
  *
  * @api-throws:public {404} \ErrorRepresentation +SomeCapability+ {user}
  */
 public function PATCH()
 {
-    ...
+    …
 }
 ```
 
@@ -53,14 +53,14 @@ With an error code:
 
 ```php
 /**
- * ...
+ * …
  *
- * @api-throws:public {403} \ErrorRepresentation (\AppError::USER_NOT_ALLOWED) 
+ * @api-throws:public {403} \ErrorRepresentation (\AppError::USER_NOT_ALLOWED)
  *     If the user isn't allowed to do something.
  */
 public function PATCH()
 {
-    ...
+    …
 }
 ```
 
@@ -68,13 +68,13 @@ Standard usage:
 
 ```php
 /**
- * ...
+ * …
  *
- * @api-throws:public {404} \ErrorRepresentation If the user isn't allowed to do 
+ * @api-throws:public {404} \ErrorRepresentation If the user isn't allowed to do
  *     something.
  */
 public function PATCH()
 {
-    ...
+    …
 }
 ```

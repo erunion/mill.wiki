@@ -5,7 +5,7 @@ This defines a required capability in your API that the developer's application 
 
 ## Requirements
 | Required? | Needs a visibility | Supports versioning | Supports deprecation |
-| :--- | :--- | :--- | :--- | 
+| :--- | :--- | :--- | :--- |
 | 🚫 | 🚫 | 🚫 | 🚫 |
 
 ## Breakdown
@@ -18,13 +18,13 @@ On a resource action:
 
 ```php
 /**
- * ...
+ * …
  * @api-capability SomeApplicationCapability
- * ...
+ * …
  */
 public function PATCH()
 {
-    ...
+    …
 }
 ```
 
@@ -32,7 +32,7 @@ On a representation field:
 
 ```php
 $representation = [
-    ...
+    …
 
     /**
      * @api-label Download permission setting
@@ -42,6 +42,6 @@ $representation = [
      */
     'download' => true,
 
-    ...
+    …
 ];
 ```

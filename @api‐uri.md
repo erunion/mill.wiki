@@ -5,7 +5,7 @@ This allows you to describe the URI(s) that a resource action services.
 
 ## Requirements
 | Required? | Needs a visibility | Supports versioning | Supports deprecation |
-| :--- | :--- | :--- | :--- | 
+| :--- | :--- | :--- | :--- |
 | ✅ | ✅ | 🚫 | ✅ |
 
 ## Breakdown
@@ -17,14 +17,14 @@ This allows you to describe the URI(s) that a resource action services.
 ## Examples
 ```php
 /**
- * ...
+ * …
  * @api-uri:private {Movies} /movies
  *
  * @api-uri:private:deprecated {Theaters\Movies} /theaters/+id/movies
- * ...
+ * …
  */
 public function PATCH()
 {
-    ...
+    …
 }
 ```

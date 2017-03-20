@@ -5,7 +5,7 @@ This is a look-around reference that allows you to pull in related documentation
 
 ## Requirements
 | Required? | Needs a visibility | Supports versioning | Supports deprecation |
-| :--- | :--- | :--- | :--- | 
+| :--- | :--- | :--- | :--- |
 | 🚫 | 🚫 | 🚫  | 🚫 |
 
 ## Breakdown
@@ -17,7 +17,7 @@ This is a look-around reference that allows you to pull in related documentation
 ## Examples
 ```php
 $representation = [
-    ...
+    …
 
     /**
      * @api-label Privacy settings
@@ -27,7 +27,7 @@ $representation = [
      */
     'privacy' => $this->getPrivacy($object, $request)
 
-    ...
+    …
 ];
 ```
 

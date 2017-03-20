@@ -5,7 +5,7 @@ A short description of what the resource, resource action, or representation fie
 
 ## Requirements
 | Required? | Needs a visibility | Supports versioning | Supports deprecation |
-| :--- | :--- | :--- | :--- | 
+| :--- | :--- | :--- | :--- |
 | ✅  | 🚫 | 🚫 | 🚫 |
 
 ## Breakdown
@@ -22,7 +22,7 @@ On a resource:
  */
 class Controller
 {
-    ...
+    …
 }
 ```
 
@@ -31,11 +31,11 @@ On a resource action:
 ```php
 /**
  * @api-label Update data on a group of videos.
- * ...
+ * …
  */
 public function PATCH()
 {
-    ...
+    …
 }
 ```
 
@@ -43,7 +43,7 @@ On a representation field:
 
 ```php
 $representation = [
-    ...
+    …
 
     /**
      * @api-label Description
@@ -52,6 +52,6 @@ $representation = [
      */
     'description' => $this->movie->description,
 
-    ...
+    …
 ];
 ```

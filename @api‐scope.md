@@ -5,7 +5,7 @@ This corresponds to an available user authentication token scope (ex. "create", 
 
 ## Requirements
 | Required? | Needs a visibility | Supports versioning | Supports deprecation |
-| :--- | :--- | :--- | :--- | 
+| :--- | :--- | :--- | :--- |
 | 🚫 | 🚫 | 🚫 | 🚫 |
 
 ## Breakdown
@@ -17,14 +17,14 @@ This corresponds to an available user authentication token scope (ex. "create", 
 ## Examples
 ```php
 /**
- * ...
+ * …
  *
  * @api-scope edit
  *
- * ...
+ * …
  */
 public function PATCH()
 {
-    ...
+    …
 }
 ```

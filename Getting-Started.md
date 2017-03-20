@@ -17,7 +17,7 @@ namespace MyApplication;
  */
 class UsersController extends \MyApplication\Controller
 {
-    ...
+    …
 }
 
 ```
@@ -31,20 +31,20 @@ If you'd also like to include a full Markdown representation (or anything else, 
 namespace MyApplication;
 
 /**
- * Ham tri-tip labore tongue esse pastrami ipsum shank ullamco boudin pig 
- * sausage. Sunt landjaeger id, venison incididunt ex pork belly ut eu. 
- * Chuck frankfurter tenderloin sed ipsum turducken. Alcatra esse rump, 
- * culpa laboris sausage ut dolor filet mignon frankfurter meatloaf strip 
- * steak excepteur. Lorem tempor kevin eiusmod doner dolore ipsum ribeye 
- * boudin dolore duis culpa non anim est. Capicola ea velit salami. 
- * Leberkas capicola beef excepteur, aliquip brisket occaecat drumstick 
+ * Ham tri-tip labore tongue esse pastrami ipsum shank ullamco boudin pig
+ * sausage. Sunt landjaeger id, venison incididunt ex pork belly ut eu.
+ * Chuck frankfurter tenderloin sed ipsum turducken. Alcatra esse rump,
+ * culpa laboris sausage ut dolor filet mignon frankfurter meatloaf strip
+ * steak excepteur. Lorem tempor kevin eiusmod doner dolore ipsum ribeye
+ * boudin dolore duis culpa non anim est. Capicola ea velit salami.
+ * Leberkas capicola beef excepteur, aliquip brisket occaecat drumstick
  * elit short loin.
  *
  * @api-label Search
  */
 class UsersController extends \MyApplication\Controller
 {
-    ...
+    …
 }
 ```
 
@@ -71,18 +71,18 @@ class UsersController extends \MyApplication\Controller
      * @api-contentType application/json
      *
      * @api-param:public {int} page (optional) The page number to show.
-     * @api-param:public {int} per_page (optional) Number of items to show on 
+     * @api-param:public {int} per_page (optional) Number of items to show on
      *     each page. Max 100.
      * @api-param:public {string} query Search query.
      *
      * @api-return:public {collection} \MyApplication\Representation\User
      *
-     * @api-throws:public {503} \MyApplication\Representation\Error If search 
+     * @api-throws:public {503} \MyApplication\Representation\Error If search
      *     is disabled.
      */
     public function GET()
     {
-        ...
+        …
     }
 }
 ```
@@ -97,7 +97,7 @@ Here we're denoting that the action:
 * Can throw a `503 Service Unavailable` error if search is disabled.
 
 ### Representations
-A representation is an object of data that can be returned in a resource action. Since these cover a lot more data than a standard resource action, documenting them is a bit more work. 
+A representation is an object of data that can be returned in a resource action. Since these cover a lot more data than a standard resource action, documenting them is a bit more work.
 
 ```php
 <?php
@@ -115,7 +115,7 @@ class User extends \MyApplication\Representation
              * @api-label The canonical relative URI for the user
              * @api-field uri
              * @api-type uri
-             */        
+             */
             'uri' => sprintf('/users/%d', $user->id),
 
             /**
@@ -123,8 +123,8 @@ class User extends \MyApplication\Representation
              * @api-field name
              * @api-type string
              */
-            'name' => $user->getName(),    
-            
+            'name' => $user->getName(),
+
             /**
              * @api-label The user's metadata
              * @api-field metadata
@@ -164,7 +164,7 @@ class User extends \MyApplication\Representation
                          */
                         'total' => $user->getAlbums()->total
                     ]
-                ]           
+                ]
             ]
         ];
     }

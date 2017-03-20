@@ -5,7 +5,7 @@ A request parameter that can be supplied to a resource action.
 
 ## Requirements
 | Required? | Needs a visibility | Supports versioning | Supports deprecation |
-| :--- | :--- | :--- | :--- | 
+| :--- | :--- | :--- | :--- |
 | 🚫 | ✅ | ✅ | ✅ |
 
 ## Breakdown

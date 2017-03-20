@@ -1,4 +1,4 @@
-This describes the content that exists inside of the supported parent [`@api-type`](@api‐type). 
+This describes the content that exists inside of the supported parent [`@api-type`](@api‐type).
 
 This is only allowed on representation fields who's [`@api-type`](@api‐type) is either `array` or `representation`.
 
@@ -9,13 +9,13 @@ This is only allowed on representation fields who's [`@api-type`](@api‐type) i
 When `representation`:
 
 | Required? | Needs a visibility | Supports versioning | Supports deprecation |
-| :--- | :--- | :--- | :--- | 
+| :--- | :--- | :--- | :--- |
 | ✅ | 🚫 | ✅ | 🚫 |
 
 When `array`:
 
 | Required? | Needs a visibility | Supports versioning | Supports deprecation |
-| :--- | :--- | :--- | :--- | 
+| :--- | :--- | :--- | :--- |
 | 🚫 | 🚫 | ✅ | 🚫 |
 
 ## Breakdown
@@ -28,7 +28,7 @@ On an array:
 
 ```php
 $representation = [
-    ...
+    …
 
     /**
      * @api-label MPAA rating
@@ -38,7 +38,7 @@ $representation = [
      */
     'content_rating' => $content_rating,
 
-    ...
+    …
 ];
 ```
 
@@ -46,8 +46,8 @@ On a representation:
 
 ```php
 $representation = [
-    ...
-    
+    …
+
     /**
      * @api-label Pictures
      * @api-field pictures
@@ -56,6 +56,6 @@ $representation = [
      */
     'pictures' => (new \PictureRepresentation)->create(),
 
-    ...
+    …
 ];
 ```

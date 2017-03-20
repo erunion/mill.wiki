@@ -5,7 +5,7 @@ This describes the type of data that a representation data field contains.
 
 ## Requirements
 | Required? | Needs a visibility | Supports versioning | Supports deprecation |
-| :--- | :--- | :--- | :--- | 
+| :--- | :--- | :--- | :--- |
 | ✅  | 🚫 | ✅  | 🚫 |
 
 ## Available Types
@@ -25,16 +25,16 @@ This describes the type of data that a representation data field contains.
 ## Examples
 ```php
 $representation = [
-    ...
+    …
 
     /**
      * @api-label The canonical relative URI for the user
      * @api-field uri
      * @api-type uri
-     */        
+     */
     'uri' => sprintf('/users/%d', $user->id),
 
-    ...
+    …
 
     /**
      * @api-label MPAA rating
@@ -44,6 +44,6 @@ $representation = [
      */
     'content_rating' => $content_rating,
 
-    ...
+    …
 ];
 ```

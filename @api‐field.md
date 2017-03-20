@@ -5,7 +5,7 @@ This describes a piece of data in the representation that a resource action can 
 
 ## Requirements
 | Required? | Needs a visibility | Supports versioning | Supports deprecation |
-| :--- | :--- | :--- | :--- | 
+| :--- | :--- | :--- | :--- |
 | ✅  | 🚫 | ✅  | 🚫 |
 
 ## Breakdown
@@ -16,15 +16,15 @@ This describes a piece of data in the representation that a resource action can 
 ## Examples
 ```php
 $representation = [
-    ...
+    …
 
     /**
      * @api-label The canonical relative URI for the user
      * @api-field uri
      * @api-type uri
-     */        
+     */
     'uri' => sprintf('/users/%d', $user->id),
-              
+
     /**
      * @api-label The user's metadata
      * @api-field metadata
@@ -64,9 +64,9 @@ $representation = [
                  */
                 'total' => $user->getAlbums()->total
             ]
-        ]           
+        ]
     ],
 
-    ...
+    …
 ];
 ```

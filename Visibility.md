@@ -8,13 +8,13 @@ To choose what visibility your annotation should have, suffix your annotation wi
  * @api-uriSegment {/movies/+id} {integer} id Movie ID
  * @api-uri:private {Films} /films/+id
  * @api-uriSegment {/films/+id} {integer} id Film ID
- * 
- * @api-throws:private {403} \Some\ErrorErrorRepresentation If the user isn't 
+ *
+ * @api-throws:private {403} \Some\ErrorErrorRepresentation If the user isn't
  *    allowed to do something.
  */
 public function PATCH()
 {
-    ...
+    …
 }
 ```
 

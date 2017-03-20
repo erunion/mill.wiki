@@ -32,11 +32,11 @@ $ ./vendor/bin/mill generate blueprints/
 Compiling controllers and representations…
 Generating API Blueprint files…
  - API version: 1.0
- 7/7 [============================] 
+ 7/7 [============================]
  - API version: 1.1
- 7/7 [============================] 
+ 7/7 [============================]
  - API version: 1.1.1
- 7/7 [============================] 
+ 7/7 [============================]
 
 Done!
 ```
@@ -51,7 +51,7 @@ api.apib        representations resources
 ```
 
 ```
-$ cat blueprints/1.1/api.apib 
+$ cat blueprints/1.1/api.apib
 FORMAT: 1A
 
 # Mill unit test API, Showtimes
@@ -68,12 +68,13 @@ Information on a specific movie.
     + `id` (integer, required) - Movie ID
 + Response 200 (application/json)
     + Attributes (Movie)
+…
 ```
 
 Mill also generates individual parts of your documentation for you. This is helpful if you have people working on API design work, but just want to work on the API Blueprint files (and have someone else do the backend work).
 
 ```
-$ cat blueprints/1.1/resources/Movies.apib 
+$ cat blueprints/1.1/resources/Movies.apib
 # Group Movies
 ## Movies [/movies/{id}]
 Information on a specific movie.
@@ -102,7 +103,7 @@ This action requires a bearer token with `edit` scope.
 ```
 
 ```
-$ cat blueprints/1.1/representations/Movie.apib 
+$ cat blueprints/1.1/representations/Movie.apib
 ## Movie
 - `cast` (array[Person]) - Cast
 - `content_rating` (enum[string]) - MPAA rating
