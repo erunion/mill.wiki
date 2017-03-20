@@ -129,7 +129,7 @@ Example:
 You can find usage details for parameter tokens in the [`@api-param`](@api‐param#tokens) documentation.
 
 #### `<uriSegments>`
-#### `<translations>`
+##### `<translations>`
 The uriSegment translations section allows you to set up translation elements for [`@api-uriSegment`](@api‐uriSegment) annotations. Say, in your code, the route for a video is at `/videos/+video_id`, but in your documentation, you want it to just say `/videos/+id`, this is the place todo that.
 
 Example:
