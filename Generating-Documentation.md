@@ -29,12 +29,14 @@ Example usage:
 
 ```
 $ ./vendor/bin/mill generate blueprints/
-Compiling controllers and representations...
-Generating API Blueprint files...
+Compiling controllers and representations…
+Generating API Blueprint files…
  - API version: 1.0
- 2/2 [============================] 100%
+ 7/7 [============================] 
  - API version: 1.1
- 2/2 [============================] 100%
+ 7/7 [============================] 
+ - API version: 1.1.1
+ 7/7 [============================] 
 
 Done!
 ```
