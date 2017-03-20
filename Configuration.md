@@ -30,8 +30,8 @@
         </filter>
 
         <errors>
-            <class name="\My\Application\Representations\Error" needsErrorCode="false" />
-            <class name="\My\Application\Representations\CodedError" needsErrorCode="true" />
+            <class name="\My\Application\Representations\Error" method="create" needsErrorCode="false" />
+            <class name="\My\Application\Representations\CodedError" method="create" needsErrorCode="true" />
         </errors>
     </representations>
 </mill>
@@ -68,7 +68,10 @@ The `<representations`> parameter lets you inform Mill on where your API data re
 ##### `<errors>`
 The representation `<errors>` parameter lets you tell Mill where your error representations are (the content that is returned from [`@api-throws`](@api‐throws) annotations. Here you can specify a `<class>` with a a fully-qualified class name. 
 
-A required attribute for the `<class>` element here, is `needsErrorCode`, which tells Mill if your error representation handles, and returns, a unique error code. The way that looks in your documentation is:
+Required attributes for the `<class>` element are:
+
+* `method`: Same in the way that representations in your `<representations>` declaration have method attributes to tell Mill where your documentation lives, error representations require the same.
+* `needsErrorCode`: Informs Mill if your error representation handles, and returns, a unique error code. The way that looks in your documentation is:
 
 ```php
 /**
