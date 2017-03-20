@@ -1,4 +1,4 @@
-In order to instruct Mill on where to look for documentation, and any constraints you may have, Mill requires the use of an XML configuration file (`mill.xml`).
+ In order to instruct Mill on where to look for documentation, and any constraints you may have, Mill requires the use of an XML configuration file (`mill.xml`).
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
@@ -141,6 +141,27 @@ Example:
         <translation from="id" to="video_id" />
     </translations>
 </uriSegments>
+```
+
+#### `<generators>`
+These settings let you control the documnetation generators that Mill supports from the `./bin/mill generate` command.
+
+##### `<blueprint>`
+###### `<excludes>`
+* Use `<exclude>` elements to specify a resource group that should be excluded from API Blueprint generation and compilation.
+  * Make sure to add a `group` attribute so Mill knows what group you're excluding..
+
+Example:
+
+```xml
+<generators>
+    <blueprint>
+        <excludes>
+            <exclude group="/" />
+            <exclude group="OAuth" />
+        </excludes>
+    </blueprint>
+</generators>
 ```
 
 ### Notes
