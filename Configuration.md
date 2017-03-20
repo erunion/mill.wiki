@@ -71,14 +71,14 @@ A required attribute for the `<class>` element here, is `needsErrorCode`, which 
 
 ```php
 /**
- * ...
+ * …
  *
  * @api-throws:public {403} \ErrorRepresentation (\AppError::USER_NOT_ALLOWED) 
  *     If the user isn't allowed to do something.
  */
 public function PATCH()
 {
-    ...
+    …
 }
 ```
 
