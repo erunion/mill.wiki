@@ -14,7 +14,7 @@ A request parameter that can be supplied to a resource action.
 | `:visibility` | [Visibility decorator](Visibility) | ✅ |
 | `{type}` | This can be a reference to the type of variable that is being passed in (string, boolean, array, etc.), or can be one of the [tokens](#tokens) that are configured for your API. | 🚫 |
 | `variable` | This is the name of the variable that the developer should pass in the request. | 🚫 |
-| `\[value1|value2\]` | This is a list of available values that the developer can use with this parameter. | ✅ |
+| `[value1\|value2]` | This is a list of available values that the developer can use with this parameter. | ✅ |
 | `(optional)` | Flag that indicates that the parameter is, well, optional. | ✅ |
 | `+capability+` | Defined capability that the instance developer's application should possess. | ✅ |
 | `description` | Description of what the parameter is for. | 🚫 |
