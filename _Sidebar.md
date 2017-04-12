@@ -9,7 +9,7 @@
 * [[Deprecation]]
 * [[Visibility]]
 * Resources
- * [[@api‐label]]
+  * [[@api‐label]]
 * Actions
  * [[@api‐capability]]
  * [[@api‐contentType]]
