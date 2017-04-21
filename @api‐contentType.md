@@ -6,7 +6,7 @@ This designates the Content-Type that a resource action returns.
 ## Requirements
 | Required? | Needs a visibility | Supports versioning | Supports deprecation |
 | :--- | :--- | :--- | :--- |
-| ✅  | 🚫 | 🚫 | 🚫 |
+| ✅  | 🚫 | ✅ | 🚫 |
 
 ### Breakdown
 | Tag | Description | Optional |
