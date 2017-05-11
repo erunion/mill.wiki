@@ -1,7 +1,9 @@
 This allows you to describe the URI(s) that a resource action services.
 
 ## Syntax
-> @api-uri:visibility {group} uri
+```
+@api-uri:visibility {group} uri
+```
 
 ## Requirements
 | Required? | Needs a visibility | Supports versioning | Supports deprecation |
