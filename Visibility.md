@@ -1,6 +1,4 @@
-> **Note:** Visibility status is not currently being used when generating documentation, however there are plans to hook it up to the internal API Blueprint generator to let you compile documentation for public/private resources and representations.
-
-Deprecated status is not currently being used when generating documentation, however, there are plans to hook it up to the internal generator system to make it available in your compiled API Blueprints and manual Mill API usages.
+> **Note:** Visibility status is not currently being used when generating API Blueprint files, however there are future plans to hook it up to that generator.
 
 We have the concept of an annotation visibility "decorator" that allows you to set certain annotations as private, or explicitly public. With this additional metadata, you can do cool things like only show certain endpoints or parameters to privileged developers in your documentation.
 
