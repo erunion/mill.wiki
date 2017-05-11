@@ -3,7 +3,9 @@ Like a standard [PHPDoc](https://phpdoc.org/) [`@return`](https://phpdoc.org/doc
 The `{return type}` should be indicative of the HTTP code that will be delivered (ex. "collection", "object", "created", etc.), and the `\Representation` should be representative of the type of response and data that this action deals with. Say if this is a user data action, it might return a `\UserRepresentation`, or however that is set up in your application.
 
 ## Syntax
-> @api-return:visibility {return type} \Representation description
+```
+@api-return:visibility {return type} \Representation description
+```
 
 ## Requirements
 | Required? | Needs a visibility | Supports versioning | Supports deprecation |
