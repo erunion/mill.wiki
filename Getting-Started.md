@@ -70,10 +70,10 @@ class UsersController extends \MyApplication\Controller
      *
      * @api-contentType application/json
      *
-     * @api-param:public {int} page (optional) The page number to show.
-     * @api-param:public {int} per_page (optional) Number of items to show on
-     *     each page. Max 100.
-     * @api-param:public {string} query Search query.
+     * @api-param:public page (int, optional) - The page number to show.
+     * @api-param:public per_page (integer, optional) - Number of items to show 
+     *     on each page. Max 100.
+     * @api-param:public query (string) - Search query.
      *
      * @api-return:public {collection} \MyApplication\Representation\User
      *
@@ -112,55 +112,39 @@ class User extends \MyApplication\Representation
     {
         return [
             /**
-             * @api-label The canonical relative URI for the user
-             * @api-field uri
-             * @api-type uri
+             * @api-data uri (uri) - The canonical relative URI for the user.
              */
             'uri' => sprintf('/users/%d', $user->id),
 
             /**
-             * @api-label The user's display name
-             * @api-field name
-             * @api-type string
+             * @api-data name (string) - The users' display name.
              */
             'name' => $user->getName(),
 
             /**
-             * @api-label The user's metadata
-             * @api-field metadata
-             * @api-type object
+             * @api-data metadata (object) - The users' metadata.
              */
             'metadata' => [
                 /**
-                 * @api-label A list of resource URIs related to the user
-                 * @api-field metadata.connections
-                 * @api-type object
+                 * @api-data metadata.connections (object) - A list of resource URIs related to the user.
                  */
                 'connections' => [
                     /**
-                     * @api-label Info about the albums created by this user
-                     * @api-field metadata.connections.albums
-                     * @api-type object
+                     * @api-data metadata.connections.albums (object) - Info about the albums created by this user.
                      */
                     'albums' => [
                         /**
-                         * @api-label URI that resolves to the connection data.
-                         * @api-field uri
-                         * @api-type uri
+                         * @api-data uri (uri) - URI that resolves to the connection data.
                          */
                         'uri' => sprintf('/users/%s/albums', $user->id),
 
                         /**
-                         * @api-label Array of HTTP methods allowed on this URI.
-                         * @api-field options
-                         * @api-type array
+                         * @api-data options (array) - Array of HTTP methods allowed on this URI.
                          */
                         'options' => ['GET'],
 
                         /**
-                         * @api-label Total number of items on this connection.
-                         * @api-field total
-                         * @api-type number
+                         * @api-data total (number) - Total number of items on this connection.
                          */
                         'total' => $user->getAlbums()->total
                     ]
