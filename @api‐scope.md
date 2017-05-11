@@ -1,7 +1,9 @@
 This corresponds to an available user authentication token scope (ex. "create", "edit", "interact`, etc.) that is required for a resource action.
 
 ## Syntax
-> @api-scope scope description
+```
+@api-scope scope description
+```
 
 ## Requirements
 | Required? | Needs a visibility | Supports versioning | Supports deprecation |
