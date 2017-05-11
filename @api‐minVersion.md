@@ -1,7 +1,9 @@
 This allows you to denote the minimum API version required for a resource action.
 
 ## Syntax
-> @api-minVersion version
+```
+@api-minVersion version
+```
 
 ## Requirements
 | Required? | Needs a visibility | Supports versioning | Supports deprecation |
