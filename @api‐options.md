@@ -13,7 +13,7 @@ This is only available on the `enum` [`@api‐type`](@api‐type).
 ## Breakdown
 | Tag | Description | Optional |
 | :--- | :--- | :--- |
-| `[option1|option2|option3]` | A pipe-delimited list of available enumerated options. | 🚫 |
+| `[option1\|option2\|option3]` | A pipe-delimited list of available enumerated options. | 🚫 |
 
 ## Examples
 ```php
