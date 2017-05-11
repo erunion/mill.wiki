@@ -1,7 +1,9 @@
 This represents an exception that may be thrown inside of a resource action.
 
 ## Syntax
-> @api-throws:visibility {http code} \Representation (error code) +capability+ description
+```
+@api-throws:visibility {http code} \Representation (error code) +capability+ description
+```
 
 ## Requirements
 | Required? | Needs a visibility | Supports versioning | Supports deprecation |
@@ -24,7 +26,7 @@ In addition to supporting straight descriptions, the [`@api-throws`](@api-throws
 @api-throws:public {404} \ErrorRepresentation {user}
 ```
 
-In this case, this exception will be thrown when the `{user}` passed into the route (usually via the URI) is not found. The generated error message for this becomes: "If the user cannot be found"
+In this case, this exception will be thrown when the `{user}` passed into the route (usually via the URI) is not found. The generated error message for this becomes: "If the user cannot be found."
 
 There also exist the concept of a subtype, represented as:
 
@@ -32,7 +34,7 @@ There also exist the concept of a subtype, represented as:
 @api-throws:public {404} \ErrorRepresentation {user,group}
 ```
 
-This means that if the supplied group could not be found for the supplied user, an exception will be thrown.  The generated error message for this is: "If the user cannot be found in the group"
+This means that if the supplied group could not be found for the supplied user, an exception will be thrown.  The generated error message for this is: "If the user cannot be found in the group."
 
 ## Examples
 Usage with a capability and description type:
