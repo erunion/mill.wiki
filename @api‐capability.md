@@ -1,7 +1,9 @@
 This defines a required capability in your API that the developer's application needs to possess in order to execute the resource action, or get the representation field in the endpoint response.
 
 ## Syntax
-> @api-capability capability
+```
+@api-capability capability
+```
 
 ## Requirements
 | Required? | Needs a visibility | Supports versioning | Supports deprecation |
@@ -35,10 +37,7 @@ $representation = [
     …
 
     /**
-     * @api-label Download permission setting
-     * @api-field download
-     * @api-type boolean
-     * @api-capability SomeApplicationCapability
+     * @api-data download (boolean, SomeApplicationCapability) - Download permission setting
      */
     'download' => true,
 
