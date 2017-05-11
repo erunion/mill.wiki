@@ -27,11 +27,7 @@ In representations, the [`@api-version`](@api-version) annotation works as any o
 
 ```php
 /**
- * The users' pictures
- *
- * @api-field pictures
- * @api-type representation
- * @api-subtype \MyApplication\Representations\Picture
+ * @api-data pictures (\MyApplication\Representations\Picture) - The users' pictures
  * @api-version >=3.2
  */
 ```
