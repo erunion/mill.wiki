@@ -25,7 +25,7 @@ A request parameter that can be supplied to a resource action.
 | Members | If this parameter has acceptable values (like in the case of an `enum` type), you can document those values here along with a description for what the value is, or means. | ✅ |
 
 ### Supported Types
-| Type | Blueprint conversion |
+| Type | API Blueprint conversion |
 | :--- | :--- |
 | array | array |
 | boolean | boolean |
