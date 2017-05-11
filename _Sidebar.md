@@ -23,10 +23,4 @@
   * [[@api‐uriSegment]]
 * Representations
   * [[@api‐data]]
-  * [[@api‐capability]]
-  * [[@api‐field]]
-  * [[@api‐label]]
-  * [[@api‐options]]
   * [[@api‐see]]
-  * [[@api‐subtype]]
-  * [[@api‐type]]
