@@ -124,9 +124,9 @@ Example:
 
 ```xml
 <parameterTokens>
-    <token name="page">{int} page (optional) The page number to show.</token>
-    <token name="per_page">{int} per_page (optional) Number of items to show on each page. Max 100.</token>
-    <token name="filter">{string} filter (optional) Filter to apply to the results.</token>
+    <token name="page">page (integer, optional) - The page number to show.</token>
+    <token name="per_page">per_page (integer, optional) - Number of items to show on each page. Max 100.</token>
+    <token name="filter">filter (string, optional) - Filter to apply to the results.</token>
 </parameterTokens>
 ```
 
@@ -134,7 +134,7 @@ You can find usage details for parameter tokens in the [`@api-param`](@api‐par
 
 #### `<uriSegments>`
 ##### `<translations>`
-The uriSegment translations section allows you to set up translation elements for [`@api-uriSegment`](@api‐uriSegment) annotations. Say, in your code, the route for a video is at `/videos/+video_id`, but in your documentation, you want it to just say `/videos/+id`, this is the place todo that.
+The URI segment translations section allows you to set up translation elements for [`@api-uriSegment`](@api‐uriSegment) annotations. Say, in your code, the route for a video is at `/videos/+video_id`, but in your documentation, you want it to just say `/videos/+id`, this is the place to do that.
 
 Example:
 
@@ -147,7 +147,7 @@ Example:
 ```
 
 #### `<generators>`
-These settings let you control the documnetation generators that Mill supports from the `./bin/mill generate` command.
+These settings let you control the documentation generators that Mill supports from the `./bin/mill generate` command.
 
 ##### `<blueprint>`
 ###### `<excludes>`
