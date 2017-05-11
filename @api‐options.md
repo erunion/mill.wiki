@@ -8,7 +8,7 @@ This is only available on the `enum` [`@api‐type`](@api‐type).
 ## Requirements
 | Required? | Needs a visibility | Supports versioning | Supports deprecation |
 | :--- | :--- | :--- | :--- |
-| ✅ * | 🚫 | ✅ | 🚫 |
+| ✅  | 🚫 | ✅ | 🚫 |
 
 ## Breakdown
 | Tag | Description | Optional |
