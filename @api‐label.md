@@ -1,7 +1,9 @@
-A short description of what the resource, resource action, or representation field handles.
+A short description of what the resource, or resource action handles.
 
 ## Syntax
-> @api-label description
+```
+@api-label description
+```
 
 ## Requirements
 | Required? | Needs a visibility | Supports versioning | Supports deprecation |
@@ -11,7 +13,7 @@ A short description of what the resource, resource action, or representation fie
 ## Breakdown
 | Tag | Description | Optional |
 | :--- | :--- | :--- |
-| `description` | Description of what resource, resource action, or representation field handles. | 🚫 |
+| `description` | Description of what resource, or resource action handles. | 🚫 |
 
 ## Examples
 On a resource:
@@ -37,21 +39,4 @@ public function PATCH()
 {
     …
 }
-```
-
-On a representation field:
-
-```php
-$representation = [
-    …
-
-    /**
-     * @api-label Description
-     * @api-field description
-     * @api-type string
-     */
-    'description' => $this->movie->description,
-
-    …
-];
 ```
