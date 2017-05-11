@@ -126,25 +126,30 @@ class User extends \MyApplication\Representation
              */
             'metadata' => [
                 /**
-                 * @api-data metadata.connections (object) - A list of resource URIs related to the user.
+                 * @api-data metadata.connections (object) - A list of resource 
+                 *     URIs related to the user.
                  */
                 'connections' => [
                     /**
-                     * @api-data metadata.connections.albums (object) - Info about the albums created by this user.
+                     * @api-data metadata.connections.albums (object) - Info 
+                     *     about the albums created by this user.
                      */
                     'albums' => [
                         /**
-                         * @api-data uri (uri) - URI that resolves to the connection data.
+                         * @api-data uri (uri) - URI that resolves to the 
+                         *     connection data.
                          */
                         'uri' => sprintf('/users/%s/albums', $user->id),
 
                         /**
-                         * @api-data options (array) - Array of HTTP methods allowed on this URI.
+                         * @api-data options (array) - Array of HTTP methods 
+                         *     allowed on this URI.
                          */
                         'options' => ['GET'],
 
                         /**
-                         * @api-data total (number) - Total number of items on this connection.
+                         * @api-data total (number) - Total number of items on 
+                         *     this connection.
                          */
                         'total' => $user->getAlbums()->total
                     ]
