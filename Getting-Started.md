@@ -70,10 +70,10 @@ class UsersController extends \MyApplication\Controller
      *
      * @api-contentType application/json
      *
-     * @api-param:public page (int, optional) - The page number to show.
-     * @api-param:public per_page (integer, optional) - Number of items to show 
+     * @api-param:public page (integer) - The page number to show.
+     * @api-param:public per_page (integer) - Number of items to show 
      *     on each page. Max 100.
-     * @api-param:public query (string) - Search query.
+     * @api-param:public query (string, required) - Search query.
      *
      * @api-return:public {collection} \MyApplication\Representation\User
      *
