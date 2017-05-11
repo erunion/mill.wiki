@@ -23,20 +23,35 @@ This describes a piece of data within a representation that a resource action ca
 | `Description` | A description for that this data is. | 🚫 |
 | Members | If this parameter has acceptable values (like in the case of an `enum` type), you can document those values here along with a description for what the value is, or means. | ✅ |
 
-## Available Types
-| Type | Allows subtype | Requires [`@api-subtype`](@api-subtype) | Requires options |
-| :--- | :--- | :--- | :--- |
-| array | ✅ | 🚫 | 🚫 |
-| boolean | 🚫 | 🚫 | 🚫 |
-| datetime | 🚫 | 🚫 | 🚫 |
-| enum | 🚫 | 🚫 | ✅  |
-| number | 🚫 | 🚫 | 🚫 |
-| object | 🚫 | 🚫 | 🚫 |
-| representation | ✅ | ✅ | 🚫 |
-| string | 🚫 | 🚫 | 🚫 |
-| timestamp | 🚫 | 🚫 | 🚫 |
-| uri | 🚫 | 🚫 | 🚫 |
+### Supported Types
+| Type | API Blueprint conversion |
+| :--- | :--- |
+| array | array |
+| boolean | boolean |
+| datetime | string |
+| float | number |
+| enum | enum |
+| integer | number |
+| number | number |
+| object | object |
+| string | string |
+| timestamp | string |
+| uri | string |
 
+#### Representations
+If your dataset is a Mill representation, you can document that by setting the type to the FQN of the representation in question.
+
+```
+/**
+ * @api-data pictures (\PictureRepresentation) - Pictures
+ */
+'pictures' => (new \PictureRepresentation)->create(),
+```
+
+#### Subtypes
+Mill allows you, if necessary, to define a single subtype for a dataset. For example, if you have an array that contains objects, you can set the `type` as `array<object>`. Alternatively, if you have an array of representations, you can do the same with `array<\RepresentationFQN>`.
+
+Currently, only `array` types are allowed to contain subtypes. To define subtypes of objects, use a `@api-data` annotation for each property.
 
 ## Examples
 ```php
@@ -44,48 +59,34 @@ $representation = [
     …
 
     /**
-     * @api-label The canonical relative URI for the user
-     * @api-field uri
-     * @api-type uri
+     * @api-data uri (uri) - The canonical relative URI for the user.
      */
     'uri' => sprintf('/users/%d', $user->id),
 
     /**
-     * @api-label The user's metadata
-     * @api-field metadata
-     * @api-type object
+     * @api-data metadata (object) - The users' metadata.
      */
     'metadata' => [
         /**
-         * @api-label A list of resource URIs related to the user
-         * @api-field metadata.connections
-         * @api-type object
+         * @api-data metadata.connections (object) - A list of resource URIs related to the user.
          */
         'connections' => [
             /**
-             * @api-label Information about the albums created by this user
-             * @api-field metadata.connections.albums
-             * @api-type object
+             * @api-data metadata.connections.albums (object) - Information about the albums created by this user.
              */
             'albums' => [
                 /**
-                 * @api-label API URI that resolves to the connection data.
-                 * @api-field uri
-                 * @api-type uri
+                 * @api-data uri (uri) - API URI that resolves to the connection data.
                  */
                 'uri' => sprintf('/users/%s/albums', $user->id),
 
                 /**
-                 * @api-label An array of HTTP methods allowed on this URI.
-                 * @api-field options
-                 * @api-type array
+                 * @api-data options (array) - An array of HTTP methods allowed on this URI.
                  */
                 'options' => ['GET'],
 
                 /**
-                 * @api-label Total number of items on this connection.
-                 * @api-field total
-                 * @api-type number
+                 * @api-label total (number) -Total number of items on this connection.
                  */
                 'total' => $user->getAlbums()->total
             ]
@@ -101,12 +102,44 @@ $representation = [
     …
 
     /**
-     * @api-label MPAA rating
-     * @api-field content_rating
-     * @api-type enum
-     * @api-options [G|PG|PG-13|R|NC-17|X|NR|UR]
+     * @api-data content_rating (enum) - MPAA rating
+     *     + Members
+     *         - `G`
+     *         - `PG`
+     *         - `PG-13`
+     *         - `R`
+     *         - `NC-17`
+     *         - `X`
+     *         - `NR`
+     *         - `UR`
      */
     'content_rating' => $content_rating,
+
+    …
+];
+```
+
+```
+$representation = [
+    …
+
+    /**
+     * @api-data content_ratings (array<object>) - MPAA ratings
+     */
+    'content_ratings' => $content_ratings,
+
+    …
+];
+```
+
+```
+$representation = [
+    …
+
+    /**
+     * @api-data pictures (\PictureRepresentation) - Pictures
+     */
+    'pictures' => (new \PictureRepresentation)->create(),
 
     …
 ];
