@@ -1,7 +1,9 @@
-This designates the Content-Type that a resource action returns.
+This designates the HTTP Content-Type that a resource action returns.
 
 ## Syntax
-> @api-contentType content-type
+```
+@api-contentType content-type
+```
 
 ## Requirements
 | Required? | Needs a visibility | Supports versioning | Supports deprecation |
@@ -11,7 +13,7 @@ This designates the Content-Type that a resource action returns.
 ### Breakdown
 | Tag | Description | Optional |
 | :--- | :--- | :--- |
-| `content-type` | HTTP Content-Type that a resource action returns. Example: `application/json` | 🚫 |
+| `content-type` | HTTP Content-Type that a resource action returns. | 🚫 |
 
 ## Examples
 ```php
