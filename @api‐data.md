@@ -41,7 +41,7 @@ This describes a piece of data within a representation that a resource action ca
 #### Representations
 If your dataset is a Mill representation, you can document that by setting the type to the FQN of the representation in question.
 
-```
+```php
 /**
  * @api-data pictures (\PictureRepresentation) - Pictures
  */
@@ -145,7 +145,7 @@ $representation = [
 
 Representation:
 
-```
+```php
 $representation = [
     …
 
