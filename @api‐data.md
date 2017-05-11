@@ -54,6 +54,8 @@ Mill allows you, if necessary, to define a single subtype for a dataset. For exa
 Currently, only `array` types are allowed to contain subtypes. To define subtypes of objects, use a `@api-data` annotation for each property.
 
 ## Examples
+Common uses:
+
 ```php
 $representation = [
     …
@@ -102,6 +104,8 @@ $representation = [
 ];
 ```
 
+Documented enum:
+
 ```php
 $representation = [
     …
@@ -124,7 +128,9 @@ $representation = [
 ];
 ```
 
-```
+Array of objects:
+
+```php
 $representation = [
     …
 
@@ -137,6 +143,7 @@ $representation = [
 ];
 ```
 
+Representation:
 ```
 $representation = [
     …
