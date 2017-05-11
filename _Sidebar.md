@@ -10,7 +10,7 @@
 * [[Visibility]]
 * Resources
   * [[@api‐label]]
-* Actions
+* Resource Actions
   * [[@api‐capability]]
   * [[@api‐contentType]]
   * [[@api‐label]]
