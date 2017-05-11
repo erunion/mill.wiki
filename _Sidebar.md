@@ -22,6 +22,7 @@
   * [[@api‐uri]]
   * [[@api‐uriSegment]]
 * Representations
+  * [[@api‐data]]
   * [[@api‐capability]]
   * [[@api‐field]]
   * [[@api‐label]]
