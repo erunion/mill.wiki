@@ -28,6 +28,7 @@ This describes a piece of data within a representation that a resource action ca
 | :--- | :--- |
 | array | array |
 | boolean | boolean |
+| date | string |
 | datetime | string |
 | float | number |
 | enum | enum |
