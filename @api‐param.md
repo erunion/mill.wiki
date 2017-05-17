@@ -29,6 +29,7 @@ A request parameter that can be supplied to a resource action.
 | :--- | :--- |
 | array | array |
 | boolean | boolean |
+| date | string |
 | datetime | string |
 | float | number |
 | enum | enum |
