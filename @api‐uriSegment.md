@@ -21,6 +21,22 @@ This allows you to describe the segments, or parameters, of a particular resourc
 | `description` | Description of what the parameter is for. | 🚫 |
 | Members | If this URI segment has acceptable values (like in the case of an `enum` type), you can document those values here along with a description for what the value is, or means. | ✅ |
 
+### Supported Types
+| Type | API Blueprint conversion |
+| :--- | :--- |
+| array | array |
+| boolean | boolean |
+| date | string |
+| datetime | string |
+| float | number |
+| enum | enum |
+| integer | number |
+| number | number |
+| object | object |
+| string | string |
+| timestamp | string |
+| uri | string |
+
 ## Examples
 ```php
 /**
