@@ -1,4 +1,4 @@
-This corresponds to an available user authentication token scope (ex. "create", "edit", "interact`, etc.) that is required for a resource action.
+This corresponds to an available user authentication token scope (ex. "create", "edit", "interact`, etc.) that is required for a resource action, or a representation datapoint.
 
 ## Syntax
 ```
