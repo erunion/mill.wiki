@@ -30,3 +30,10 @@ public function PATCH()
     …
 }
 ```
+
+```php
+/**
+ * @api-data director (\Mill\Examples\Showtimes\Representations\Person) - Director
+ * @api-scope public
+ */
+```
