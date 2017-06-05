@@ -23,4 +23,5 @@
   * [[@api‐uriSegment]]
 * Representations
   * [[@api‐data]]
+  * [[@api‐scope]]
   * [[@api‐see]]
