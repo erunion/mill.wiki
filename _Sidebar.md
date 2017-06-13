@@ -3,6 +3,7 @@
 * [[Configuration]]
 * [[Language Syntax]]
 * [[Generating Documentation]]
+* [[Generating Changelogs]]
 
 #### Language Syntax
 * [[API Versioning]]
