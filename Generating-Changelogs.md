@@ -75,10 +75,10 @@ Mill wraps important pieces of content in the JSON-encoded changelog that can th
 
 | Change type | HTML class | `data` attribute |
 | :--- | :--- | :--- |
-| content_type | mill-changelog_content_type | data-mill-content-type |
-| http_code | mill-changelog_http_code | data-mill-http-code |
-| method | mill-changelog_method | data-mill-method |
-| field | mill-changelog_field | data-mill-field |
-| parameter | mill-changelog_parameter | data-mill-parameter |
-| representation | mill-changelog_representation | data-mill-representation |
-| uri | mill-changelog_uri | data-mill-uri |
+| Content-Type header | `mill-changelog_content_type` | `data-mill-content-type` |
+| HTTP code | `mill-changelog_http_code` | `data-mill-http-code` |
+| Representation | `mill-changelog_representation` | `data-mill-representation` |
+| Representation field | `mill-changelog_field` | `data-mill-field` |
+| Resource action method | `mill-changelog_method` | `data-mill-method` |
+| Resource action parameter| `mill-changelog_parameter` | `data-mill-parameter` |
+| Resource action URI | `mill-changelog_uri` | `data-mill-uri` |
