@@ -57,3 +57,28 @@ $ cat resources/examples/Showtimes/blueprints/changelog.md
 - `external_urls.tickets` has been removed from the `Movie` representation.
 …
 ```
+
+### JSON 
+If you wish to get a JSON-encoded version of the changelog instead, you can use the changelog API directly.
+
+```
+$container = new \Mill\Container([
+ 'config.path' => '/path/to/your/mill.xml'
+]);
+
+$generator = new Mill\Generator\Changelog($container['config'], null);
+$changelog = $generator->generateJson();
+var_dump($changelog);
+```
+
+Mill wraps important pieces of content in the JSON-encoded changelog that can then be styled according to however you want to render it:
+
+| Change type | HTML class | `data` attribute |
+| :--- | :--- | :--- |
+| content_type | mill-changelog_content_type | data-mill-content-type |
+| http_code | mill-changelog_http_code | data-mill-http-code |
+| method | mill-changelog_method | data-mill-method |
+| field | mill-changelog_field | data-mill-field |
+| parameter | mill-changelog_parameter | data-mill-parameter |
+| representation | mill-changelog_representation | data-mill-representation |
+| uri | mill-changelog_uri | data-mill-uri |
