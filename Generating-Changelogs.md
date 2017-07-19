@@ -82,3 +82,4 @@ Mill wraps important pieces of content in the JSON-encoded changelog that can th
 | Resource action method | `mill-changelog_method` | `data-mill-method` |
 | Resource action parameter| `mill-changelog_parameter` | `data-mill-parameter` |
 | Resource action URI | `mill-changelog_uri` | `data-mill-uri` |
+| Resource group names | `mill-changelog_resource_group` | `data-mill-resource-group` |
