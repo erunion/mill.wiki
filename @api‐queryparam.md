@@ -1,8 +1,8 @@
 A request parameter that can be supplied to a resource action via the query string.
 
-> If you need to describe a parameter that can be used within a body payload, use the [[@api-param]] annotation.
+> If you need to describe a parameter that can be used within a body payload, use the [[@api-param|@api‐param]] annotation.
 
-The syntax for this is exactly the same as [[@api-param]].
+The syntax for this is exactly the same as [[@api-param|@api‐param]].
 
 ## Examples
 Using a token:
