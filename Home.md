@@ -6,7 +6,7 @@ Mill is an annotation-based DSL for documenting a REST API and assisting you in 
 * Automatically generate API changelogs
 * Production ready
 
-## Documentation
+## Resources
 ### Getting Started
 * [[Configuration]]
 * [[Documenting your API]]
