@@ -1,6 +1,6 @@
 A request parameter that can be supplied to a resource action via a body payload.
 
-> If you need to describe a parameter that can be used within a query string, use the [[@api-queryparam]] annotation.
+> If you need to describe a parameter that can be used within a query string, use the [[@api-queryparam|@api‐queryparam]] annotation.
 
 ## Syntax
 ```php
@@ -17,13 +17,13 @@ A request parameter that can be supplied to a resource action via a body payload
 ## Breakdown
 | Tag | Optional | Description |
 | :--- | :--- | :--- |
-| :visibility | ✓ | [[Visibility decorator]] |
+| :visibility | ✓ | [[Visibility decorator&vert;visibility]] |
 | fieldName | × | This is the name of the variable that the developer should pass in the request. |
 | sampleData | ✓ | This is a sample of what the contents of the parameter should be. For example, if you're passing in a number, this can be "50". |
 | type | × | This can be a reference to the type of variable that is being passed in (string, boolean, array, etc.), or can be one of the [tokens](#tokens) that are configured for your API. |
 | required&vert;optional | ✓ | A flag that indicates that the parameter is, well, optional. If nothing is supplied, it defaults to being `optional`. |
 | nullable | ✓ | A flag that indicates that the parameter is nullable. If nothing is supplied, it defaults to being non-nullable. |
-| vendor:tagName | ✓ | Defined vendor tag. See the [[@api-vendortag]] documentation for more information. There is no limit to the amount of vendor tags you can specify on a parameter. |
+| vendor:tagName | ✓ | Defined vendor tag. See the [[@api-vendortag&vert;@api‐vendortag]] documentation for more information. There is no limit to the amount of vendor tags you can specify on a parameter. |
 | Description | × | Description for what the parameter is for. |
 | Members | ✓ | If this parameter has acceptable values (like in the case of an `enum` type), you can document those values here along with a description for what the value is, or means. |
 
@@ -61,7 +61,7 @@ In your [[configuration]] file:
 </parameterTokens>
 ```
 
-And then you can just reference the token as part of [[@api-param]]:
+And then you can just reference the token as part of `@api-param`:
 
 ```php
 @api-param:public {page}
