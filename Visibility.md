@@ -24,4 +24,4 @@ public function PATCH()
 }
 ```
 
-Visibility decorators are required on [[@api-param]], [[@api-queryparam]], [[@api-return]], [[@api-error]], and [[@api-path]].
+Visibility decorators are required on [[@api-param|@api‐param]], [[@api-queryparam|@api‐queryparam]], [[@api-return|@api‐return]], [[@api-error|@api‐error]], and [[@api-path|@api‐path]].
