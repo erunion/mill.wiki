@@ -18,7 +18,7 @@ The return type should be indicative of the HTTP code that will be delivered (ex
 ## Breakdown
 | Tag | Optional | Description |
 | :--- | :--- | :--- |
-| :visibility | ✓ | [[Visibility decorator]] |
+| :visibility | ✓ | [[Visibility decorator&vert;visibility]] |
 | returnType | × | The type of response that will be returned. Example: `ok`, `accepted`, `notmodified`, etc. |
 | \Representation | ✓ | The fully qualified class name for a representation that will be returned. If your action is handling things like a `{delete}` or `{notmodified}` call, that normally don't return any data, you can exclude this. |
 | Description | * | A short description describing why, or what, this response is. A description is only required when the returning HTTP code for this return is non-200. |
@@ -38,7 +38,7 @@ The return type should be indicative of the HTTP code that will be delivered (ex
 | | updated |
 | 304 Not Modified | notmodified |
 
-> **Note:** This does not support documenting 400 or 500 error codes. For those, use [[@api-error]] instead.
+> **Note:** This does not support documenting 400 or 500 error codes. For those, use [[@api-error|@api‐error]] instead.
 
 ## Examples
 ```php
