@@ -38,7 +38,7 @@ The return type should be indicative of the HTTP code that will be delivered (ex
 | | updated |
 | 304 Not Modified | notmodified |
 
-> **Note:** `@api-return` does not support returning 400 or 500 error codes. If you need those, use [[@api-error]] instead.
+> **Note:** This does not support documenting 400 or 500 error codes. For those, use [[@api-error]] instead.
 
 ## Examples
 ```php
