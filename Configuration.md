@@ -95,7 +95,7 @@ Currently supported authentication flows are `bearer` and `oauth2`.
 #### Scopes
 If your API has an authentication system that requires a specific scope(s) for using an API endpoint, use this to document those.
 
-You can find usage details for scopes in the [[@api‐scope]] documentation.
+You can find usage details for scopes in the [[@api-scope|@api‐scope]] documentation.
 
 ### Compilers
 The `<compilers>` element lets you control the documentation compilers that Mill supports from the [[compile|Compiling Documentation]] command.
@@ -153,7 +153,7 @@ The `<info>` element allows you to configure some information about your API:
 ```
 
 ### Parameter Tokens
-Parameter tokens allow you to create an [[@api‐param]] or [[@api‐queryparam]] shortcode to save time for common elements in your API (like paging or sorting).
+Parameter tokens allow you to create an [[@api-param|@api‐param]] or [[@api-queryparam|@api‐queryparam]] shortcode to save time for common elements in your API (like paging or sorting).
 
 Example:
 
