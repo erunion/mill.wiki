@@ -1,7 +1,4 @@
-@api-contenttype
----
-
-This designates the HTTP `Content-Type` that a resource action returns.
+The `@api-contenttype` annotation designates the HTTP `Content-Type` that a resource action returns.
 
 ## Syntax
 ```php
