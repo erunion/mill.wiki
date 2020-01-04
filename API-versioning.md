@@ -23,7 +23,7 @@ On resource actions, `@api-version` is a block-level annotation. This means that
 Versioning is currently only supported on [[@api-param]], [[@api-return]], and [[@api-error]].
 
 ### Representations
-In representations, the [[@api-version]] annotation works as any other annotation.
+In representations, the `@api-version` annotation works as any other annotation.
 
 ```php
 /**
