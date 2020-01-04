@@ -165,11 +165,11 @@ Example:
 </parameterTokens>
 ```
 
-You can find usage details for parameter tokens in the [[@api‐param]] and [[@api‐queryparam#tokens]] documentation.
+You can find usage details for parameter tokens in the [[@api-param|@api‐param]] and [[@api-queryparam|@api‐queryparam#tokens]] documentation.
 
 ### Path Parameters
 #### Translations
-The path parameters translations section allows you to set up translation elements for [[@api‐pathparam]] annotations. Say, in your code, the route for a video is at `/videos/+video_id`, but in your documentation, you want it to just say `/videos/+id`, this is the place to do that.
+The path parameters translations section allows you to set up translation elements for [[@api-pathname|@api‐pathparam]] annotations. Say, in your code, the route for a video is at `/videos/+video_id`, but in your documentation, you want it to just say `/videos/+id`, this is the place to do that.
 
 Example:
 
@@ -210,7 +210,7 @@ The `<representations`> setting lets you inform Mill on where your API data repr
 ```
 
 #### Errors
-The representation `<errors>` setting lets you tell Mill where your error representations are (the content that is returned from [[@api-error]] annotations. Here you can specify a `<class>` with a fully-qualified class name.
+The representation `<errors>` setting lets you tell Mill where your error representations are (the content that is returned from [[@api-error|@api‐error]] annotations. Here you can specify a `<class>` with a fully-qualified class name.
 
 Required attributes for the `<class>` element are:
 
@@ -243,7 +243,7 @@ Configure your API servers with the `<servers>` element.
 ```
 
 ### Tags
-When building [[resource actions]], you can use [[@api-group]] to place your action within a specific group (or tag), that you can later use to reference. The `<tags>` config is here so you can configure your grouping tags, and potentially any additional metadata descriptions you'd like to attach to those in your compiled specifications.
+When building [[resource actions]], you can use [[@api-group|@api‐group]] to place your action within a specific group (or tag), that you can later use to reference. The `<tags>` config is here so you can configure your grouping tags, and potentially any additional metadata descriptions you'd like to attach to those in your compiled specifications.
 
 ```xml
 <tags>
@@ -264,7 +264,7 @@ If you'd like to add additional metadata (that you can eventually filter your do
 </vendorTags>
 ```
 
-You can find usage details for vendor tags in the [[@api-vendortag]], [[@api-param]], [[@api-queryparam]], [[@api-return]], and [[@api-error]] documentation.
+You can find usage details for vendor tags in the [[@api-vendortag|@api‐vendortag]], [[@api-param|@api‐param]], [[@api-queryparam|@api‐queryparam]], [[@api-return|@api‐return]], and [[@api-error|@api‐error]] documentation.
 
 ### Versions
 The `<versions>` setting lets you inform Mill on the various version of your API that exist. From here, Mill will then know what versions to compile documentation for.
