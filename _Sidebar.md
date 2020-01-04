@@ -1,6 +1,5 @@
 <img src="https://raw.githubusercontent.com/erunion/mill/master/logo.svg" width="50" />
 
-## Mill
 ### Getting Started
 * [[Configuration]]
 * [[Documenting your API]]
