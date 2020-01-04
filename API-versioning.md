@@ -20,7 +20,7 @@ On resource actions, `@api-version` is a block-level annotation. This means that
 * Anything below `@api-version >=3.4` will have `version = >=3.4`.
 * And anything that doesn't follow am `@api-version` annotation will be treated as being available across all versions.
 
-Versioning is currently only supported on [[@api-param]], [[@api-return]], and [[@api-error]].
+Versioning is currently only supported on [[@api-param|@api‐param]], [[@api-return|@api‐return]], and [[@api-error|@api‐error]].
 
 ### Representations
 In representations, the `@api-version` annotation works as any other annotation.
