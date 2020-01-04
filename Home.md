@@ -12,10 +12,10 @@ Mill is an annotation-based DSL for documenting a REST API and assisting you in 
   * [[Deprecation]]
   * [[Resources]]
   * [[Resource Actions]]
-  * [[[[Representations]]
+  * [[Representations]]
 * Annotation Reference
   * [[@api-contenttype]]
-  * [[@api-data]]
+  * [[@api‐data]]
   * [[@api-error]]
   * [[@api-group]]
   * [[@api-label]]
