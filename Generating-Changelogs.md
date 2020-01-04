@@ -1,6 +1,6 @@
 Mill includes a `mill` command line application for doing various tasks on your API, including compiling your documentation into a Markdown-represented changelog.
 
-```shell
+```
 $ ./bin/mill changelog --help
 Usage:
   changelog [options] [--] <output>
@@ -25,7 +25,7 @@ Help:
 
 Example usage:
 
-```shell
+```
 $ ./vendor/bin/mill changelog specs/
 Compiling a changelog...
 
@@ -36,7 +36,7 @@ This will compile a `changelog.md` file into the `specs/` directory.
 
 Looking at that file, we can see that we have changelog!
 
-```shell
+```
 $ cat examples/Showtimes/specs/changelog.md | less
 # Changelog: Mill unit test API, Showtimes
 
