@@ -1,4 +1,4 @@
-<img src="https://raw.githubusercontent.com/erunion/mill/master/logo.svg" width="50" />
+<img src="https://raw.githubusercontent.com/erunion/mill/master/logo.svg" alt="logo"width="100" />
 
 ### Getting Started
 * [[Configuration]]
