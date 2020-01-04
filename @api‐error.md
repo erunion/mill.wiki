@@ -13,11 +13,11 @@ The `@api-error` annotation represents an exception that may be returned on a re
 ## Breakdown
 | Tag | Optional | Description |
 | :--- | :--- | :--- |
-| :visibility | ✓ | [[Visibility decorator]] |
+| :visibility | ✓ | [[Visibility decorator&vert;visibility]] |
 | httpCode | × | The HTTP code that will be returned. Example: `404`, `403`, etc. |
 | \Representation | × | The fully qualified class name for a representation that will be returned. |
 | error code | ✓ | An optional error code, if your application supports unique error codes, that this error returns. This can either be a numerical code (ex. `(1234)`), or a fully qualified static accessor (ex. (`\Some\Exception::NOT_ALLOWED`). |
-| vendor:tagName | ✓ | Defined vendor tag. See the [[@api-vendortag]] documentation for more information. There is no limit to the amount of vendor tags you can specify on a parameter. |
+| vendor:tagName | ✓ | Defined vendor tag. See the [[@api-vendortag&vert;@api‐vendortag]] documentation for more information. There is no limit to the amount of vendor tags you can specify on a parameter. |
 | description | ✓ | A short description describing why, or what, this error is. |
 
 ## Examples
