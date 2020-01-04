@@ -29,4 +29,4 @@ public function GET()
 }
 ```
 
-Deprecated decorators are only available on [[@api-param|@api‐param]], [[@api-queryparam|api‐queryparam]] and [[@api-path|@api‐path]].
+Deprecated decorators are only available on [[@api-param|@api‐param]], [[@api-queryparam|@api‐queryparam]] and [[@api-path|@api‐path]].
