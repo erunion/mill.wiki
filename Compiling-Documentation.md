@@ -3,7 +3,7 @@ Mill includes a `mill` command line application for doing various tasks on your 
 ## OpenAPI
 Mill will compile your documentation into an [OpenAPI](https://swagger.io/) specification.
 
-```shell
+```
 $ ./vendor/bin/mill compile docs/
 Compiling controllers and representations...
 Compiling OpenAPI files...
@@ -18,7 +18,7 @@ Done!
 
 If we look at the versioned directories that it created, `docs/1.1`, we'll see the compiled specification for v1.1 of our API.
 
-```shell
+```
 $ ls specs/1.1
 api.json tags
 
@@ -62,7 +62,7 @@ $ cat specs/1.1/api.json | less
 
 Mill also generates individual specifications for each of your tags.
 
-```shell
+```
 $ ls specs/1.1/tags
 Movies.json   Theaters.json
 ```
@@ -72,7 +72,7 @@ These tagged specifications contain only resources and representations that are 
 ## API Blueprint
 Mill will compile your documentation into an [API Blueprint](https://apiblueprint.org/) specification.
 
-```shell
+```
 $ ./vendor/bin/mill compile --format=apiblueprint docs/
 Compiling controllers and representations...
 Compiling OpenAPI files...
@@ -87,7 +87,7 @@ Done!
 
 If we look at the versioned directories that it created, `docs/1.1`, we'll see the compiled specification for v1.1 of our API.
 
-```shell
+```
 $ ls specs/1.1
 api.apib        representations resources
 
@@ -112,7 +112,7 @@ Information on a specific movie.
 
 Mill also generates individual parts of your documentation for you. This is helpful if you have people working on API design work, but just want to work on the API Blueprint files (and have someone else do the backend work).
 
-```shell
+```
 $ cat specs/1.1/tags/Movies.apib | less
 # Group Movies
 ## Movies [/movies/{id}]
@@ -140,7 +140,7 @@ This action requires a bearer token with `edit` scope.
                 + `G`
 ```
 
-```shell
+```
 $ cat specs/1.1/representations/Movie.apib | less
 ## Movie
 - `cast` (array[Person]) - Cast
