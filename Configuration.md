@@ -98,7 +98,7 @@ If your API has an authentication system that requires a specific scope(s) for u
 You can find usage details for scopes in the [[@api‐scope]] documentation.
 
 ### Compilers
-The `<compilers>` element lets you control the documentation compilers that Mill supports from the [[compile]] command.
+The `<compilers>` element lets you control the documentation compilers that Mill supports from the [compile](Compiling Documentation) command.
 
 #### Excludes
 * Use `<exclude>` elements to specify a resource group that should be excluded from compiled specifications.
