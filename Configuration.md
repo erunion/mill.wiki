@@ -153,7 +153,7 @@ The `<info>` element allows you to configure some information about your API:
 ```
 
 ### Parameter Tokens
-Parameter tokens allow you to create an [[@api-param]] or [[@api-queryparam]] shortcode to save time for common elements in your API (like paging or sorting).
+Parameter tokens allow you to create an [[@api‐param]] or [[@api‐queryparam]] shortcode to save time for common elements in your API (like paging or sorting).
 
 Example:
 
@@ -165,11 +165,11 @@ Example:
 </parameterTokens>
 ```
 
-You can find usage details for parameter tokens in the [[@api-param]] and [[@api-queryparam#tokens]] documentation.
+You can find usage details for parameter tokens in the [[@api‐param]] and [[@api‐queryparam#tokens]] documentation.
 
 ### Path Parameters
 #### Translations
-The path parameters translations section allows you to set up translation elements for [[@api-pathparam]] annotations. Say, in your code, the route for a video is at `/videos/+video_id`, but in your documentation, you want it to just say `/videos/+id`, this is the place to do that.
+The path parameters translations section allows you to set up translation elements for [[@api‐pathparam]] annotations. Say, in your code, the route for a video is at `/videos/+video_id`, but in your documentation, you want it to just say `/videos/+id`, this is the place to do that.
 
 Example:
 
