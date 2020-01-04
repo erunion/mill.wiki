@@ -95,7 +95,7 @@ Currently supported authentication flows are `bearer` and `oauth2`.
 #### Scopes
 If your API has an authentication system that requires a specific scope(s) for using an API endpoint, use this to document those.
 
-You can find usage details for scopes in the [[@api-scope]] documentation.
+You can find usage details for scopes in the [[@api‐scope]] documentation.
 
 ### Compilers
 The `<compilers>` element lets you control the documentation compilers that Mill supports from the [[compile]] command.
